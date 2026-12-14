@@ -1,0 +1,130 @@
+YearSelection,Country,CountryCode,Longitude,Latitude,TotalEvents,NetworkShutdowns,TargetedBlocks,TargetedPct,AffectedServices
+All years,Azerbaijan,AZ,47.5,40.5,1,1,0,0.0,Not specified
+All years,Bangladesh,BD,90.0,24.0,7,4,3,42.9,"Telegram, X (Twitter), Facebook Messenger, Signal, WhatsApp, Instagram, YouTube, Facebook"
+All years,Burkina Faso,BF,-2.0,13.0,2,2,0,0.0,Not specified
+All years,Burundi,BI,30.0,-3.5,1,0,1,100.0,"Facebook, WhatsApp, X (Twitter), YouTube"
+All years,Belarus,BY,28.0,53.0,5,5,0,0.0,Not specified
+All years,Democratic Republic of the Congo,CD,25.0,0.0,2,1,1,50.0,"TikTok, X (Twitter)"
+All years,Republic of the Congo,CG,15.0,-1.0,1,1,0,0.0,Not specified
+All years,Cuba,CU,-80.0,21.5,4,4,0,0.0,Not specified
+All years,Algeria,DZ,3.0,28.0,11,6,5,45.5,Internet Services
+All years,Ethiopia,ET,38.0,8.0,3,2,1,33.3,"Facebook, Telegram, TikTok, YouTube"
+All years,Gabon,GA,11.75,-1.0,1,1,0,0.0,Not specified
+All years,Guinea,GN,-10.0,11.0,4,2,2,50.0,"Signal, X (Twitter), YouTube, Facebook, WhatsApp, Telegram, TikTok, Instagram"
+All years,India,IN,77.0,20.0,236,235,1,0.4,"Instant Messaging, Social Networks"
+All years,Iraq,IQ,44.0,33.0,148,138,10,6.8,Telegram
+All years,Iran,IR,53.0,32.0,11,10,1,9.1,"LinkedIn, WhatsApp, DoH, Skype, Google Play Store, Apple App Store, Instagram"
+All years,Kenya,KE,38.0,1.0,1,1,0,0.0,Not specified
+All years,Comoros,KM,44.25,-12.16666666,1,1,0,0.0,Not specified
+All years,Kazakhstan,KZ,68.0,48.0,2,2,0,0.0,Not specified
+All years,Sri Lanka,LK,81.0,7.0,1,0,1,100.0,"Facebook, Telegram, Instagram, X (Twitter), WhatsApp, Facebook Messenger"
+All years,Mali,ML,-4.0,17.0,1,0,1,100.0,Facebook
+All years,Myanmar,MM,95.96,21.91,6,5,1,16.7,"Instagram, Facebook, X (Twitter)"
+All years,Mauritania,MR,-12.0,20.0,5,5,0,0.0,Not specified
+All years,Mauritius,MU,57.55,-20.28333333,1,0,1,100.0,"Social Networks, Media Sharing"
+All years,Mozambique,MZ,35.0,-18.25,6,6,0,0.0,Not specified
+All years,Niger,NE,8.0,16.0,1,1,0,0.0,Not specified
+All years,Nigeria,NG,8.0,10.0,1,0,1,100.0,X (Twitter)
+All years,Nepal,NP,84.0,28.0,1,0,1,100.0,"WhatsApp, Reddit, Threads, WeChat, Discord, Snapchat, Signal, YouTube, Telegram, LinkedIn, Facebook Messenger, Facebook, X (Twitter), Instagram"
+All years,Panama,PA,-80.0,9.0,1,1,0,0.0,Not specified
+All years,Pakistan,PK,70.0,30.0,10,8,2,20.0,"Instagram, YouTube, Facebook, X (Twitter)"
+All years,Palestine,PS,35.2,31.9,1,1,0,0.0,Not specified
+All years,Russia,RU,100.0,60.0,1,0,1,100.0,"X (Twitter), Instagram, News Media, Facebook"
+All years,Sudan,SD,30.0,15.0,32,32,0,0.0,Not specified
+All years,Sierra Leone,SL,-11.5,8.5,1,1,0,0.0,Not specified
+All years,Senegal,SN,-14.0,14.0,4,3,1,25.0,"Instant Messaging, Social Networks"
+All years,South Sudan,SS,30.0,7.0,1,0,1,100.0,"Facebook, TikTok"
+All years,Syria,SY,38.0,35.0,81,81,0,0.0,Not specified
+All years,Chad,TD,19.0,15.0,3,3,0,0.0,Not specified
+All years,Togo,TG,1.16666666,8.0,1,0,1,100.0,"WhatsApp, Telegram, Facebook Messenger"
+All years,Turkmenistan,TM,60.0,40.0,1,1,0,0.0,Not specified
+All years,Tanzania,TZ,35.0,-6.0,1,0,1,100.0,Not specified
+All years,Ukraine,UA,32.0,49.0,4,4,0,0.0,Not specified
+All years,Uganda,UG,32.0,1.0,3,1,2,66.7,"WhatsApp, Telegram, X (Twitter), Facebook Messenger, Google Play Store, YouTube"
+All years,Venezuela,VE,-66.0,8.0,5,0,5,100.0,"Telegram, X (Twitter), Signal"
+All years,Yemen,YE,48.0,15.0,1,1,0,0.0,Not specified
+All years,Zambia,ZM,30.0,-15.0,1,0,1,100.0,"X (Twitter), Facebook, WhatsApp"
+2020,Azerbaijan,AZ,47.5,40.5,1,1,0,0.0,Not specified
+2020,Burundi,BI,30.0,-3.5,1,0,1,100.0,"Facebook, WhatsApp, X (Twitter), YouTube"
+2020,Belarus,BY,28.0,53.0,5,5,0,0.0,Not specified
+2020,Algeria,DZ,3.0,28.0,1,1,0,0.0,Not specified
+2020,Ethiopia,ET,38.0,8.0,1,1,0,0.0,Not specified
+2020,Guinea,GN,-10.0,11.0,2,2,0,0.0,Not specified
+2020,India,IN,77.0,20.0,97,97,0,0.0,Not specified
+2020,Iraq,IQ,44.0,33.0,1,1,0,0.0,Not specified
+2020,Iran,IR,53.0,32.0,1,1,0,0.0,Not specified
+2020,Mali,ML,-4.0,17.0,1,0,1,100.0,Facebook
+2020,Myanmar,MM,95.96,21.91,1,1,0,0.0,Not specified
+2020,Pakistan,PK,70.0,30.0,1,1,0,0.0,Not specified
+2020,Syria,SY,38.0,35.0,17,17,0,0.0,Not specified
+2020,Togo,TG,1.16666666,8.0,1,0,1,100.0,"WhatsApp, Telegram, Facebook Messenger"
+2020,Tanzania,TZ,35.0,-6.0,1,0,1,100.0,Not specified
+2021,Bangladesh,BD,90.0,24.0,2,1,1,50.0,"Facebook, Internet Services, Mobile Internet Services"
+2021,Burkina Faso,BF,-2.0,13.0,1,1,0,0.0,Not specified
+2021,Republic of the Congo,CG,15.0,-1.0,1,1,0,0.0,Not specified
+2021,Cuba,CU,-80.0,21.5,1,1,0,0.0,Not specified
+2021,India,IN,77.0,20.0,11,11,0,0.0,Not specified
+2021,Kazakhstan,KZ,68.0,48.0,1,1,0,0.0,Not specified
+2021,Myanmar,MM,95.96,21.91,5,4,1,20.0,"Instagram, Facebook, X (Twitter)"
+2021,Niger,NE,8.0,16.0,1,1,0,0.0,Not specified
+2021,Nigeria,NG,8.0,10.0,1,0,1,100.0,X (Twitter)
+2021,Pakistan,PK,70.0,30.0,1,0,1,100.0,"Telegram, Facebook, WhatsApp, X (Twitter), YouTube"
+2021,Sudan,SD,30.0,15.0,15,15,0,0.0,Not specified
+2021,Syria,SY,38.0,35.0,9,9,0,0.0,Not specified
+2021,Chad,TD,19.0,15.0,1,1,0,0.0,Not specified
+2021,Uganda,UG,32.0,1.0,3,1,2,66.7,"WhatsApp, Telegram, X (Twitter), Facebook Messenger, Google Play Store, YouTube"
+2021,Zambia,ZM,30.0,-15.0,1,0,1,100.0,"X (Twitter), Facebook, WhatsApp"
+2022,Burkina Faso,BF,-2.0,13.0,1,1,0,0.0,Not specified
+2022,Cuba,CU,-80.0,21.5,2,2,0,0.0,Not specified
+2022,India,IN,77.0,20.0,69,69,0,0.0,Not specified
+2022,Iran,IR,53.0,32.0,6,5,1,16.7,"LinkedIn, WhatsApp, DoH, Skype, Google Play Store, Apple App Store, Instagram"
+2022,Kazakhstan,KZ,68.0,48.0,1,1,0,0.0,Not specified
+2022,Sri Lanka,LK,81.0,7.0,1,0,1,100.0,"Facebook, Telegram, Instagram, X (Twitter), WhatsApp, Facebook Messenger"
+2022,Russia,RU,100.0,60.0,1,0,1,100.0,"X (Twitter), Instagram, News Media, Facebook"
+2022,Sudan,SD,30.0,15.0,11,11,0,0.0,Not specified
+2022,Sierra Leone,SL,-11.5,8.5,1,1,0,0.0,Not specified
+2022,Syria,SY,38.0,35.0,8,8,0,0.0,Not specified
+2022,Turkmenistan,TM,60.0,40.0,1,1,0,0.0,Not specified
+2022,Yemen,YE,48.0,15.0,1,1,0,0.0,Not specified
+2023,Bangladesh,BD,90.0,24.0,1,1,0,0.0,Not specified
+2023,Algeria,DZ,3.0,28.0,5,0,5,100.0,Internet Services
+2023,Ethiopia,ET,38.0,8.0,2,1,1,50.0,"Facebook, Telegram, TikTok, YouTube"
+2023,Gabon,GA,11.75,-1.0,1,1,0,0.0,Not specified
+2023,Guinea,GN,-10.0,11.0,2,0,2,100.0,"Signal, X (Twitter), YouTube, Facebook, WhatsApp, Telegram, TikTok, Instagram"
+2023,India,IN,77.0,20.0,23,22,1,4.3,"Instant Messaging, Social Networks"
+2023,Iraq,IQ,44.0,33.0,56,46,10,17.9,Telegram
+2023,Iran,IR,53.0,32.0,3,3,0,0.0,Not specified
+2023,Mauritania,MR,-12.0,20.0,2,2,0,0.0,Not specified
+2023,Pakistan,PK,70.0,30.0,3,2,1,33.3,"Instagram, YouTube, Facebook, X (Twitter)"
+2023,Palestine,PS,35.2,31.9,1,1,0,0.0,Not specified
+2023,Sudan,SD,30.0,15.0,1,1,0,0.0,Not specified
+2023,Senegal,SN,-14.0,14.0,2,1,1,50.0,"Instant Messaging, Social Networks"
+2023,Syria,SY,38.0,35.0,11,11,0,0.0,Not specified
+2023,Chad,TD,19.0,15.0,1,1,0,0.0,Not specified
+2023,Ukraine,UA,32.0,49.0,4,4,0,0.0,Not specified
+2024,Bangladesh,BD,90.0,24.0,4,2,2,50.0,"Telegram, X (Twitter), Facebook Messenger, Signal, WhatsApp, Instagram, YouTube, Facebook"
+2024,Cuba,CU,-80.0,21.5,1,1,0,0.0,Not specified
+2024,Algeria,DZ,3.0,28.0,5,5,0,0.0,Not specified
+2024,India,IN,77.0,20.0,25,25,0,0.0,Not specified
+2024,Iraq,IQ,44.0,33.0,46,46,0,0.0,Not specified
+2024,Kenya,KE,38.0,1.0,1,1,0,0.0,Not specified
+2024,Comoros,KM,44.25,-12.16666666,1,1,0,0.0,Not specified
+2024,Mauritania,MR,-12.0,20.0,3,3,0,0.0,Not specified
+2024,Mauritius,MU,57.55,-20.28333333,1,0,1,100.0,"Social Networks, Media Sharing"
+2024,Mozambique,MZ,35.0,-18.25,6,6,0,0.0,Not specified
+2024,Pakistan,PK,70.0,30.0,5,5,0,0.0,Not specified
+2024,Sudan,SD,30.0,15.0,1,1,0,0.0,Not specified
+2024,Senegal,SN,-14.0,14.0,2,2,0,0.0,Not specified
+2024,Syria,SY,38.0,35.0,25,25,0,0.0,Not specified
+2024,Chad,TD,19.0,15.0,1,1,0,0.0,Not specified
+2024,Venezuela,VE,-66.0,8.0,3,0,3,100.0,"Signal, X (Twitter), YouTube"
+2025,Democratic Republic of the Congo,CD,25.0,0.0,2,1,1,50.0,"TikTok, X (Twitter)"
+2025,India,IN,77.0,20.0,11,11,0,0.0,Not specified
+2025,Iraq,IQ,44.0,33.0,45,45,0,0.0,Not specified
+2025,Iran,IR,53.0,32.0,1,1,0,0.0,Not specified
+2025,Nepal,NP,84.0,28.0,1,0,1,100.0,"WhatsApp, Reddit, Threads, WeChat, Discord, Snapchat, Signal, YouTube, Telegram, LinkedIn, Facebook Messenger, Facebook, X (Twitter), Instagram"
+2025,Panama,PA,-80.0,9.0,1,1,0,0.0,Not specified
+2025,Sudan,SD,30.0,15.0,4,4,0,0.0,Not specified
+2025,South Sudan,SS,30.0,7.0,1,0,1,100.0,"Facebook, TikTok"
+2025,Syria,SY,38.0,35.0,11,11,0,0.0,Not specified
+2025,Venezuela,VE,-66.0,8.0,2,0,2,100.0,"Telegram, X (Twitter), Signal"
