@@ -1,0 +1,577 @@
+Year,YearNumber,Geography,Cause,Method,Events,Total,SharePct
+2020-01-01,2020,All countries,All causes,Network shutdown,128,132,96.97
+2020-01-01,2020,All countries,All causes,Content blocking,4,132,3.03
+2021-01-01,2021,All countries,All causes,Network shutdown,47,54,87.04
+2021-01-01,2021,All countries,All causes,Content blocking,7,54,12.96
+2022-01-01,2022,All countries,All causes,Network shutdown,100,103,97.09
+2022-01-01,2022,All countries,All causes,Content blocking,3,103,2.91
+2023-01-01,2023,All countries,All causes,Network shutdown,97,118,82.2
+2023-01-01,2023,All countries,All causes,Content blocking,21,118,17.8
+2024-01-01,2024,All countries,All causes,Network shutdown,124,130,95.38
+2024-01-01,2024,All countries,All causes,Content blocking,6,130,4.62
+2025-01-01,2025,All countries,All causes,Network shutdown,74,79,93.67
+2025-01-01,2025,All countries,All causes,Content blocking,5,79,6.33
+2020-01-01,2020,All countries,Exams,Network shutdown,25,25,100.0
+2020-01-01,2020,All countries,Exams,Content blocking,0,25,0.0
+2021-01-01,2021,All countries,Exams,Network shutdown,21,21,100.0
+2021-01-01,2021,All countries,Exams,Content blocking,0,21,0.0
+2022-01-01,2022,All countries,Exams,Network shutdown,28,28,100.0
+2022-01-01,2022,All countries,Exams,Content blocking,0,28,0.0
+2023-01-01,2023,All countries,Exams,Network shutdown,60,74,81.08
+2023-01-01,2023,All countries,Exams,Content blocking,14,74,18.92
+2024-01-01,2024,All countries,Exams,Network shutdown,84,84,100.0
+2024-01-01,2024,All countries,Exams,Content blocking,0,84,0.0
+2025-01-01,2025,All countries,Exams,Network shutdown,59,59,100.0
+2025-01-01,2025,All countries,Exams,Content blocking,0,59,0.0
+2020-01-01,2020,All countries,Elections,Network shutdown,7,10,70.0
+2020-01-01,2020,All countries,Elections,Content blocking,3,10,30.0
+2021-01-01,2021,All countries,Elections,Network shutdown,3,6,50.0
+2021-01-01,2021,All countries,Elections,Content blocking,3,6,50.0
+2022-01-01,2022,All countries,Elections,Network shutdown,0,0,
+2022-01-01,2022,All countries,Elections,Content blocking,0,0,
+2023-01-01,2023,All countries,Elections,Network shutdown,1,1,100.0
+2023-01-01,2023,All countries,Elections,Content blocking,0,1,0.0
+2024-01-01,2024,All countries,Elections,Network shutdown,3,7,42.86
+2024-01-01,2024,All countries,Elections,Content blocking,4,7,57.14
+2025-01-01,2025,All countries,Elections,Network shutdown,0,2,0.0
+2025-01-01,2025,All countries,Elections,Content blocking,2,2,100.0
+2020-01-01,2020,All countries,Protests,Network shutdown,10,11,90.91
+2020-01-01,2020,All countries,Protests,Content blocking,1,11,9.09
+2021-01-01,2021,All countries,Protests,Network shutdown,7,9,77.78
+2021-01-01,2021,All countries,Protests,Content blocking,2,9,22.22
+2022-01-01,2022,All countries,Protests,Network shutdown,6,7,85.71
+2022-01-01,2022,All countries,Protests,Content blocking,1,7,14.29
+2023-01-01,2023,All countries,Protests,Network shutdown,6,9,66.67
+2023-01-01,2023,All countries,Protests,Content blocking,3,9,33.33
+2024-01-01,2024,All countries,Protests,Network shutdown,19,21,90.48
+2024-01-01,2024,All countries,Protests,Content blocking,2,21,9.52
+2025-01-01,2025,All countries,Protests,Network shutdown,3,5,60.0
+2025-01-01,2025,All countries,Protests,Content blocking,2,5,40.0
+2020-01-01,2020,All countries,Government action,Network shutdown,61,61,100.0
+2020-01-01,2020,All countries,Government action,Content blocking,0,61,0.0
+2021-01-01,2021,All countries,Government action,Network shutdown,15,17,88.24
+2021-01-01,2021,All countries,Government action,Content blocking,2,17,11.76
+2022-01-01,2022,All countries,Government action,Network shutdown,65,67,97.01
+2022-01-01,2022,All countries,Government action,Content blocking,2,67,2.99
+2023-01-01,2023,All countries,Government action,Network shutdown,29,33,87.88
+2023-01-01,2023,All countries,Government action,Content blocking,4,33,12.12
+2024-01-01,2024,All countries,Government action,Network shutdown,18,18,100.0
+2024-01-01,2024,All countries,Government action,Content blocking,0,18,0.0
+2025-01-01,2025,All countries,Government action,Network shutdown,11,12,91.67
+2025-01-01,2025,All countries,Government action,Content blocking,1,12,8.33
+2020-01-01,2020,All countries,War/conflict,Network shutdown,25,25,100.0
+2020-01-01,2020,All countries,War/conflict,Content blocking,0,25,0.0
+2021-01-01,2021,All countries,War/conflict,Network shutdown,1,1,100.0
+2021-01-01,2021,All countries,War/conflict,Content blocking,0,1,0.0
+2022-01-01,2022,All countries,War/conflict,Network shutdown,1,1,100.0
+2022-01-01,2022,All countries,War/conflict,Content blocking,0,1,0.0
+2023-01-01,2023,All countries,War/conflict,Network shutdown,1,1,100.0
+2023-01-01,2023,All countries,War/conflict,Content blocking,0,1,0.0
+2024-01-01,2024,All countries,War/conflict,Network shutdown,0,0,
+2024-01-01,2024,All countries,War/conflict,Content blocking,0,0,
+2025-01-01,2025,All countries,War/conflict,Network shutdown,1,1,100.0
+2025-01-01,2025,All countries,War/conflict,Content blocking,0,1,0.0
+2020-01-01,2020,Iraq,All causes,Network shutdown,1,1,100.0
+2020-01-01,2020,Iraq,All causes,Content blocking,0,1,0.0
+2021-01-01,2021,Iraq,All causes,Network shutdown,0,0,
+2021-01-01,2021,Iraq,All causes,Content blocking,0,0,
+2022-01-01,2022,Iraq,All causes,Network shutdown,0,0,
+2022-01-01,2022,Iraq,All causes,Content blocking,0,0,
+2023-01-01,2023,Iraq,All causes,Network shutdown,46,56,82.14
+2023-01-01,2023,Iraq,All causes,Content blocking,10,56,17.86
+2024-01-01,2024,Iraq,All causes,Network shutdown,46,46,100.0
+2024-01-01,2024,Iraq,All causes,Content blocking,0,46,0.0
+2025-01-01,2025,Iraq,All causes,Network shutdown,45,45,100.0
+2025-01-01,2025,Iraq,All causes,Content blocking,0,45,0.0
+2020-01-01,2020,Iraq,Exams,Network shutdown,0,0,
+2020-01-01,2020,Iraq,Exams,Content blocking,0,0,
+2021-01-01,2021,Iraq,Exams,Network shutdown,0,0,
+2021-01-01,2021,Iraq,Exams,Content blocking,0,0,
+2022-01-01,2022,Iraq,Exams,Network shutdown,0,0,
+2022-01-01,2022,Iraq,Exams,Content blocking,0,0,
+2023-01-01,2023,Iraq,Exams,Network shutdown,46,55,83.64
+2023-01-01,2023,Iraq,Exams,Content blocking,9,55,16.36
+2024-01-01,2024,Iraq,Exams,Network shutdown,46,46,100.0
+2024-01-01,2024,Iraq,Exams,Content blocking,0,46,0.0
+2025-01-01,2025,Iraq,Exams,Network shutdown,44,44,100.0
+2025-01-01,2025,Iraq,Exams,Content blocking,0,44,0.0
+2020-01-01,2020,Iraq,Elections,Network shutdown,0,0,
+2020-01-01,2020,Iraq,Elections,Content blocking,0,0,
+2021-01-01,2021,Iraq,Elections,Network shutdown,0,0,
+2021-01-01,2021,Iraq,Elections,Content blocking,0,0,
+2022-01-01,2022,Iraq,Elections,Network shutdown,0,0,
+2022-01-01,2022,Iraq,Elections,Content blocking,0,0,
+2023-01-01,2023,Iraq,Elections,Network shutdown,0,0,
+2023-01-01,2023,Iraq,Elections,Content blocking,0,0,
+2024-01-01,2024,Iraq,Elections,Network shutdown,0,0,
+2024-01-01,2024,Iraq,Elections,Content blocking,0,0,
+2025-01-01,2025,Iraq,Elections,Network shutdown,0,0,
+2025-01-01,2025,Iraq,Elections,Content blocking,0,0,
+2020-01-01,2020,Iraq,Protests,Network shutdown,1,1,100.0
+2020-01-01,2020,Iraq,Protests,Content blocking,0,1,0.0
+2021-01-01,2021,Iraq,Protests,Network shutdown,0,0,
+2021-01-01,2021,Iraq,Protests,Content blocking,0,0,
+2022-01-01,2022,Iraq,Protests,Network shutdown,0,0,
+2022-01-01,2022,Iraq,Protests,Content blocking,0,0,
+2023-01-01,2023,Iraq,Protests,Network shutdown,0,0,
+2023-01-01,2023,Iraq,Protests,Content blocking,0,0,
+2024-01-01,2024,Iraq,Protests,Network shutdown,0,0,
+2024-01-01,2024,Iraq,Protests,Content blocking,0,0,
+2025-01-01,2025,Iraq,Protests,Network shutdown,0,0,
+2025-01-01,2025,Iraq,Protests,Content blocking,0,0,
+2020-01-01,2020,Iraq,Government action,Network shutdown,0,0,
+2020-01-01,2020,Iraq,Government action,Content blocking,0,0,
+2021-01-01,2021,Iraq,Government action,Network shutdown,0,0,
+2021-01-01,2021,Iraq,Government action,Content blocking,0,0,
+2022-01-01,2022,Iraq,Government action,Network shutdown,0,0,
+2022-01-01,2022,Iraq,Government action,Content blocking,0,0,
+2023-01-01,2023,Iraq,Government action,Network shutdown,0,1,0.0
+2023-01-01,2023,Iraq,Government action,Content blocking,1,1,100.0
+2024-01-01,2024,Iraq,Government action,Network shutdown,0,0,
+2024-01-01,2024,Iraq,Government action,Content blocking,0,0,
+2025-01-01,2025,Iraq,Government action,Network shutdown,1,1,100.0
+2025-01-01,2025,Iraq,Government action,Content blocking,0,1,0.0
+2020-01-01,2020,Iraq,War/conflict,Network shutdown,0,0,
+2020-01-01,2020,Iraq,War/conflict,Content blocking,0,0,
+2021-01-01,2021,Iraq,War/conflict,Network shutdown,0,0,
+2021-01-01,2021,Iraq,War/conflict,Content blocking,0,0,
+2022-01-01,2022,Iraq,War/conflict,Network shutdown,0,0,
+2022-01-01,2022,Iraq,War/conflict,Content blocking,0,0,
+2023-01-01,2023,Iraq,War/conflict,Network shutdown,0,0,
+2023-01-01,2023,Iraq,War/conflict,Content blocking,0,0,
+2024-01-01,2024,Iraq,War/conflict,Network shutdown,0,0,
+2024-01-01,2024,Iraq,War/conflict,Content blocking,0,0,
+2025-01-01,2025,Iraq,War/conflict,Network shutdown,0,0,
+2025-01-01,2025,Iraq,War/conflict,Content blocking,0,0,
+2020-01-01,2020,Algeria,All causes,Network shutdown,1,1,100.0
+2020-01-01,2020,Algeria,All causes,Content blocking,0,1,0.0
+2021-01-01,2021,Algeria,All causes,Network shutdown,0,0,
+2021-01-01,2021,Algeria,All causes,Content blocking,0,0,
+2022-01-01,2022,Algeria,All causes,Network shutdown,0,0,
+2022-01-01,2022,Algeria,All causes,Content blocking,0,0,
+2023-01-01,2023,Algeria,All causes,Network shutdown,0,5,0.0
+2023-01-01,2023,Algeria,All causes,Content blocking,5,5,100.0
+2024-01-01,2024,Algeria,All causes,Network shutdown,5,5,100.0
+2024-01-01,2024,Algeria,All causes,Content blocking,0,5,0.0
+2025-01-01,2025,Algeria,All causes,Network shutdown,0,0,
+2025-01-01,2025,Algeria,All causes,Content blocking,0,0,
+2020-01-01,2020,Algeria,Exams,Network shutdown,1,1,100.0
+2020-01-01,2020,Algeria,Exams,Content blocking,0,1,0.0
+2021-01-01,2021,Algeria,Exams,Network shutdown,0,0,
+2021-01-01,2021,Algeria,Exams,Content blocking,0,0,
+2022-01-01,2022,Algeria,Exams,Network shutdown,0,0,
+2022-01-01,2022,Algeria,Exams,Content blocking,0,0,
+2023-01-01,2023,Algeria,Exams,Network shutdown,0,5,0.0
+2023-01-01,2023,Algeria,Exams,Content blocking,5,5,100.0
+2024-01-01,2024,Algeria,Exams,Network shutdown,5,5,100.0
+2024-01-01,2024,Algeria,Exams,Content blocking,0,5,0.0
+2025-01-01,2025,Algeria,Exams,Network shutdown,0,0,
+2025-01-01,2025,Algeria,Exams,Content blocking,0,0,
+2020-01-01,2020,Algeria,Elections,Network shutdown,0,0,
+2020-01-01,2020,Algeria,Elections,Content blocking,0,0,
+2021-01-01,2021,Algeria,Elections,Network shutdown,0,0,
+2021-01-01,2021,Algeria,Elections,Content blocking,0,0,
+2022-01-01,2022,Algeria,Elections,Network shutdown,0,0,
+2022-01-01,2022,Algeria,Elections,Content blocking,0,0,
+2023-01-01,2023,Algeria,Elections,Network shutdown,0,0,
+2023-01-01,2023,Algeria,Elections,Content blocking,0,0,
+2024-01-01,2024,Algeria,Elections,Network shutdown,0,0,
+2024-01-01,2024,Algeria,Elections,Content blocking,0,0,
+2025-01-01,2025,Algeria,Elections,Network shutdown,0,0,
+2025-01-01,2025,Algeria,Elections,Content blocking,0,0,
+2020-01-01,2020,Algeria,Protests,Network shutdown,0,0,
+2020-01-01,2020,Algeria,Protests,Content blocking,0,0,
+2021-01-01,2021,Algeria,Protests,Network shutdown,0,0,
+2021-01-01,2021,Algeria,Protests,Content blocking,0,0,
+2022-01-01,2022,Algeria,Protests,Network shutdown,0,0,
+2022-01-01,2022,Algeria,Protests,Content blocking,0,0,
+2023-01-01,2023,Algeria,Protests,Network shutdown,0,0,
+2023-01-01,2023,Algeria,Protests,Content blocking,0,0,
+2024-01-01,2024,Algeria,Protests,Network shutdown,0,0,
+2024-01-01,2024,Algeria,Protests,Content blocking,0,0,
+2025-01-01,2025,Algeria,Protests,Network shutdown,0,0,
+2025-01-01,2025,Algeria,Protests,Content blocking,0,0,
+2020-01-01,2020,Algeria,Government action,Network shutdown,0,0,
+2020-01-01,2020,Algeria,Government action,Content blocking,0,0,
+2021-01-01,2021,Algeria,Government action,Network shutdown,0,0,
+2021-01-01,2021,Algeria,Government action,Content blocking,0,0,
+2022-01-01,2022,Algeria,Government action,Network shutdown,0,0,
+2022-01-01,2022,Algeria,Government action,Content blocking,0,0,
+2023-01-01,2023,Algeria,Government action,Network shutdown,0,0,
+2023-01-01,2023,Algeria,Government action,Content blocking,0,0,
+2024-01-01,2024,Algeria,Government action,Network shutdown,0,0,
+2024-01-01,2024,Algeria,Government action,Content blocking,0,0,
+2025-01-01,2025,Algeria,Government action,Network shutdown,0,0,
+2025-01-01,2025,Algeria,Government action,Content blocking,0,0,
+2020-01-01,2020,Algeria,War/conflict,Network shutdown,0,0,
+2020-01-01,2020,Algeria,War/conflict,Content blocking,0,0,
+2021-01-01,2021,Algeria,War/conflict,Network shutdown,0,0,
+2021-01-01,2021,Algeria,War/conflict,Content blocking,0,0,
+2022-01-01,2022,Algeria,War/conflict,Network shutdown,0,0,
+2022-01-01,2022,Algeria,War/conflict,Content blocking,0,0,
+2023-01-01,2023,Algeria,War/conflict,Network shutdown,0,0,
+2023-01-01,2023,Algeria,War/conflict,Content blocking,0,0,
+2024-01-01,2024,Algeria,War/conflict,Network shutdown,0,0,
+2024-01-01,2024,Algeria,War/conflict,Content blocking,0,0,
+2025-01-01,2025,Algeria,War/conflict,Network shutdown,0,0,
+2025-01-01,2025,Algeria,War/conflict,Content blocking,0,0,
+2020-01-01,2020,India,All causes,Network shutdown,97,97,100.0
+2020-01-01,2020,India,All causes,Content blocking,0,97,0.0
+2021-01-01,2021,India,All causes,Network shutdown,11,11,100.0
+2021-01-01,2021,India,All causes,Content blocking,0,11,0.0
+2022-01-01,2022,India,All causes,Network shutdown,69,69,100.0
+2022-01-01,2022,India,All causes,Content blocking,0,69,0.0
+2023-01-01,2023,India,All causes,Network shutdown,22,23,95.65
+2023-01-01,2023,India,All causes,Content blocking,1,23,4.35
+2024-01-01,2024,India,All causes,Network shutdown,25,25,100.0
+2024-01-01,2024,India,All causes,Content blocking,0,25,0.0
+2025-01-01,2025,India,All causes,Network shutdown,11,11,100.0
+2025-01-01,2025,India,All causes,Content blocking,0,11,0.0
+2020-01-01,2020,India,Exams,Network shutdown,7,7,100.0
+2020-01-01,2020,India,Exams,Content blocking,0,7,0.0
+2021-01-01,2021,India,Exams,Network shutdown,0,0,
+2021-01-01,2021,India,Exams,Content blocking,0,0,
+2022-01-01,2022,India,Exams,Network shutdown,9,9,100.0
+2022-01-01,2022,India,Exams,Content blocking,0,9,0.0
+2023-01-01,2023,India,Exams,Network shutdown,3,3,100.0
+2023-01-01,2023,India,Exams,Content blocking,0,3,0.0
+2024-01-01,2024,India,Exams,Network shutdown,6,6,100.0
+2024-01-01,2024,India,Exams,Content blocking,0,6,0.0
+2025-01-01,2025,India,Exams,Network shutdown,0,0,
+2025-01-01,2025,India,Exams,Content blocking,0,0,
+2020-01-01,2020,India,Elections,Network shutdown,5,5,100.0
+2020-01-01,2020,India,Elections,Content blocking,0,5,0.0
+2021-01-01,2021,India,Elections,Network shutdown,0,0,
+2021-01-01,2021,India,Elections,Content blocking,0,0,
+2022-01-01,2022,India,Elections,Network shutdown,0,0,
+2022-01-01,2022,India,Elections,Content blocking,0,0,
+2023-01-01,2023,India,Elections,Network shutdown,0,0,
+2023-01-01,2023,India,Elections,Content blocking,0,0,
+2024-01-01,2024,India,Elections,Network shutdown,0,0,
+2024-01-01,2024,India,Elections,Content blocking,0,0,
+2025-01-01,2025,India,Elections,Network shutdown,0,0,
+2025-01-01,2025,India,Elections,Content blocking,0,0,
+2020-01-01,2020,India,Protests,Network shutdown,2,2,100.0
+2020-01-01,2020,India,Protests,Content blocking,0,2,0.0
+2021-01-01,2021,India,Protests,Network shutdown,2,2,100.0
+2021-01-01,2021,India,Protests,Content blocking,0,2,0.0
+2022-01-01,2022,India,Protests,Network shutdown,0,0,
+2022-01-01,2022,India,Protests,Content blocking,0,0,
+2023-01-01,2023,India,Protests,Network shutdown,2,2,100.0
+2023-01-01,2023,India,Protests,Content blocking,0,2,0.0
+2024-01-01,2024,India,Protests,Network shutdown,6,6,100.0
+2024-01-01,2024,India,Protests,Content blocking,0,6,0.0
+2025-01-01,2025,India,Protests,Network shutdown,2,2,100.0
+2025-01-01,2025,India,Protests,Content blocking,0,2,0.0
+2020-01-01,2020,India,Government action,Network shutdown,60,60,100.0
+2020-01-01,2020,India,Government action,Content blocking,0,60,0.0
+2021-01-01,2021,India,Government action,Network shutdown,9,9,100.0
+2021-01-01,2021,India,Government action,Content blocking,0,9,0.0
+2022-01-01,2022,India,Government action,Network shutdown,60,60,100.0
+2022-01-01,2022,India,Government action,Content blocking,0,60,0.0
+2023-01-01,2023,India,Government action,Network shutdown,17,18,94.44
+2023-01-01,2023,India,Government action,Content blocking,1,18,5.56
+2024-01-01,2024,India,Government action,Network shutdown,13,13,100.0
+2024-01-01,2024,India,Government action,Content blocking,0,13,0.0
+2025-01-01,2025,India,Government action,Network shutdown,9,9,100.0
+2025-01-01,2025,India,Government action,Content blocking,0,9,0.0
+2020-01-01,2020,India,War/conflict,Network shutdown,23,23,100.0
+2020-01-01,2020,India,War/conflict,Content blocking,0,23,0.0
+2021-01-01,2021,India,War/conflict,Network shutdown,0,0,
+2021-01-01,2021,India,War/conflict,Content blocking,0,0,
+2022-01-01,2022,India,War/conflict,Network shutdown,0,0,
+2022-01-01,2022,India,War/conflict,Content blocking,0,0,
+2023-01-01,2023,India,War/conflict,Network shutdown,0,0,
+2023-01-01,2023,India,War/conflict,Content blocking,0,0,
+2024-01-01,2024,India,War/conflict,Network shutdown,0,0,
+2024-01-01,2024,India,War/conflict,Content blocking,0,0,
+2025-01-01,2025,India,War/conflict,Network shutdown,0,0,
+2025-01-01,2025,India,War/conflict,Content blocking,0,0,
+2020-01-01,2020,Venezuela,All causes,Network shutdown,0,0,
+2020-01-01,2020,Venezuela,All causes,Content blocking,0,0,
+2021-01-01,2021,Venezuela,All causes,Network shutdown,0,0,
+2021-01-01,2021,Venezuela,All causes,Content blocking,0,0,
+2022-01-01,2022,Venezuela,All causes,Network shutdown,0,0,
+2022-01-01,2022,Venezuela,All causes,Content blocking,0,0,
+2023-01-01,2023,Venezuela,All causes,Network shutdown,0,0,
+2023-01-01,2023,Venezuela,All causes,Content blocking,0,0,
+2024-01-01,2024,Venezuela,All causes,Network shutdown,0,3,0.0
+2024-01-01,2024,Venezuela,All causes,Content blocking,3,3,100.0
+2025-01-01,2025,Venezuela,All causes,Network shutdown,0,2,0.0
+2025-01-01,2025,Venezuela,All causes,Content blocking,2,2,100.0
+2020-01-01,2020,Venezuela,Exams,Network shutdown,0,0,
+2020-01-01,2020,Venezuela,Exams,Content blocking,0,0,
+2021-01-01,2021,Venezuela,Exams,Network shutdown,0,0,
+2021-01-01,2021,Venezuela,Exams,Content blocking,0,0,
+2022-01-01,2022,Venezuela,Exams,Network shutdown,0,0,
+2022-01-01,2022,Venezuela,Exams,Content blocking,0,0,
+2023-01-01,2023,Venezuela,Exams,Network shutdown,0,0,
+2023-01-01,2023,Venezuela,Exams,Content blocking,0,0,
+2024-01-01,2024,Venezuela,Exams,Network shutdown,0,0,
+2024-01-01,2024,Venezuela,Exams,Content blocking,0,0,
+2025-01-01,2025,Venezuela,Exams,Network shutdown,0,0,
+2025-01-01,2025,Venezuela,Exams,Content blocking,0,0,
+2020-01-01,2020,Venezuela,Elections,Network shutdown,0,0,
+2020-01-01,2020,Venezuela,Elections,Content blocking,0,0,
+2021-01-01,2021,Venezuela,Elections,Network shutdown,0,0,
+2021-01-01,2021,Venezuela,Elections,Content blocking,0,0,
+2022-01-01,2022,Venezuela,Elections,Network shutdown,0,0,
+2022-01-01,2022,Venezuela,Elections,Content blocking,0,0,
+2023-01-01,2023,Venezuela,Elections,Network shutdown,0,0,
+2023-01-01,2023,Venezuela,Elections,Content blocking,0,0,
+2024-01-01,2024,Venezuela,Elections,Network shutdown,0,3,0.0
+2024-01-01,2024,Venezuela,Elections,Content blocking,3,3,100.0
+2025-01-01,2025,Venezuela,Elections,Network shutdown,0,2,0.0
+2025-01-01,2025,Venezuela,Elections,Content blocking,2,2,100.0
+2020-01-01,2020,Venezuela,Protests,Network shutdown,0,0,
+2020-01-01,2020,Venezuela,Protests,Content blocking,0,0,
+2021-01-01,2021,Venezuela,Protests,Network shutdown,0,0,
+2021-01-01,2021,Venezuela,Protests,Content blocking,0,0,
+2022-01-01,2022,Venezuela,Protests,Network shutdown,0,0,
+2022-01-01,2022,Venezuela,Protests,Content blocking,0,0,
+2023-01-01,2023,Venezuela,Protests,Network shutdown,0,0,
+2023-01-01,2023,Venezuela,Protests,Content blocking,0,0,
+2024-01-01,2024,Venezuela,Protests,Network shutdown,0,0,
+2024-01-01,2024,Venezuela,Protests,Content blocking,0,0,
+2025-01-01,2025,Venezuela,Protests,Network shutdown,0,0,
+2025-01-01,2025,Venezuela,Protests,Content blocking,0,0,
+2020-01-01,2020,Venezuela,Government action,Network shutdown,0,0,
+2020-01-01,2020,Venezuela,Government action,Content blocking,0,0,
+2021-01-01,2021,Venezuela,Government action,Network shutdown,0,0,
+2021-01-01,2021,Venezuela,Government action,Content blocking,0,0,
+2022-01-01,2022,Venezuela,Government action,Network shutdown,0,0,
+2022-01-01,2022,Venezuela,Government action,Content blocking,0,0,
+2023-01-01,2023,Venezuela,Government action,Network shutdown,0,0,
+2023-01-01,2023,Venezuela,Government action,Content blocking,0,0,
+2024-01-01,2024,Venezuela,Government action,Network shutdown,0,0,
+2024-01-01,2024,Venezuela,Government action,Content blocking,0,0,
+2025-01-01,2025,Venezuela,Government action,Network shutdown,0,0,
+2025-01-01,2025,Venezuela,Government action,Content blocking,0,0,
+2020-01-01,2020,Venezuela,War/conflict,Network shutdown,0,0,
+2020-01-01,2020,Venezuela,War/conflict,Content blocking,0,0,
+2021-01-01,2021,Venezuela,War/conflict,Network shutdown,0,0,
+2021-01-01,2021,Venezuela,War/conflict,Content blocking,0,0,
+2022-01-01,2022,Venezuela,War/conflict,Network shutdown,0,0,
+2022-01-01,2022,Venezuela,War/conflict,Content blocking,0,0,
+2023-01-01,2023,Venezuela,War/conflict,Network shutdown,0,0,
+2023-01-01,2023,Venezuela,War/conflict,Content blocking,0,0,
+2024-01-01,2024,Venezuela,War/conflict,Network shutdown,0,0,
+2024-01-01,2024,Venezuela,War/conflict,Content blocking,0,0,
+2025-01-01,2025,Venezuela,War/conflict,Network shutdown,0,0,
+2025-01-01,2025,Venezuela,War/conflict,Content blocking,0,0,
+2020-01-01,2020,Bangladesh,All causes,Network shutdown,0,0,
+2020-01-01,2020,Bangladesh,All causes,Content blocking,0,0,
+2021-01-01,2021,Bangladesh,All causes,Network shutdown,1,2,50.0
+2021-01-01,2021,Bangladesh,All causes,Content blocking,1,2,50.0
+2022-01-01,2022,Bangladesh,All causes,Network shutdown,0,0,
+2022-01-01,2022,Bangladesh,All causes,Content blocking,0,0,
+2023-01-01,2023,Bangladesh,All causes,Network shutdown,1,1,100.0
+2023-01-01,2023,Bangladesh,All causes,Content blocking,0,1,0.0
+2024-01-01,2024,Bangladesh,All causes,Network shutdown,2,4,50.0
+2024-01-01,2024,Bangladesh,All causes,Content blocking,2,4,50.0
+2025-01-01,2025,Bangladesh,All causes,Network shutdown,0,0,
+2025-01-01,2025,Bangladesh,All causes,Content blocking,0,0,
+2020-01-01,2020,Bangladesh,Exams,Network shutdown,0,0,
+2020-01-01,2020,Bangladesh,Exams,Content blocking,0,0,
+2021-01-01,2021,Bangladesh,Exams,Network shutdown,0,0,
+2021-01-01,2021,Bangladesh,Exams,Content blocking,0,0,
+2022-01-01,2022,Bangladesh,Exams,Network shutdown,0,0,
+2022-01-01,2022,Bangladesh,Exams,Content blocking,0,0,
+2023-01-01,2023,Bangladesh,Exams,Network shutdown,0,0,
+2023-01-01,2023,Bangladesh,Exams,Content blocking,0,0,
+2024-01-01,2024,Bangladesh,Exams,Network shutdown,0,0,
+2024-01-01,2024,Bangladesh,Exams,Content blocking,0,0,
+2025-01-01,2025,Bangladesh,Exams,Network shutdown,0,0,
+2025-01-01,2025,Bangladesh,Exams,Content blocking,0,0,
+2020-01-01,2020,Bangladesh,Elections,Network shutdown,0,0,
+2020-01-01,2020,Bangladesh,Elections,Content blocking,0,0,
+2021-01-01,2021,Bangladesh,Elections,Network shutdown,0,0,
+2021-01-01,2021,Bangladesh,Elections,Content blocking,0,0,
+2022-01-01,2022,Bangladesh,Elections,Network shutdown,0,0,
+2022-01-01,2022,Bangladesh,Elections,Content blocking,0,0,
+2023-01-01,2023,Bangladesh,Elections,Network shutdown,0,0,
+2023-01-01,2023,Bangladesh,Elections,Content blocking,0,0,
+2024-01-01,2024,Bangladesh,Elections,Network shutdown,0,0,
+2024-01-01,2024,Bangladesh,Elections,Content blocking,0,0,
+2025-01-01,2025,Bangladesh,Elections,Network shutdown,0,0,
+2025-01-01,2025,Bangladesh,Elections,Content blocking,0,0,
+2020-01-01,2020,Bangladesh,Protests,Network shutdown,0,0,
+2020-01-01,2020,Bangladesh,Protests,Content blocking,0,0,
+2021-01-01,2021,Bangladesh,Protests,Network shutdown,0,1,0.0
+2021-01-01,2021,Bangladesh,Protests,Content blocking,1,1,100.0
+2022-01-01,2022,Bangladesh,Protests,Network shutdown,0,0,
+2022-01-01,2022,Bangladesh,Protests,Content blocking,0,0,
+2023-01-01,2023,Bangladesh,Protests,Network shutdown,1,1,100.0
+2023-01-01,2023,Bangladesh,Protests,Content blocking,0,1,0.0
+2024-01-01,2024,Bangladesh,Protests,Network shutdown,2,4,50.0
+2024-01-01,2024,Bangladesh,Protests,Content blocking,2,4,50.0
+2025-01-01,2025,Bangladesh,Protests,Network shutdown,0,0,
+2025-01-01,2025,Bangladesh,Protests,Content blocking,0,0,
+2020-01-01,2020,Bangladesh,Government action,Network shutdown,0,0,
+2020-01-01,2020,Bangladesh,Government action,Content blocking,0,0,
+2021-01-01,2021,Bangladesh,Government action,Network shutdown,1,1,100.0
+2021-01-01,2021,Bangladesh,Government action,Content blocking,0,1,0.0
+2022-01-01,2022,Bangladesh,Government action,Network shutdown,0,0,
+2022-01-01,2022,Bangladesh,Government action,Content blocking,0,0,
+2023-01-01,2023,Bangladesh,Government action,Network shutdown,0,0,
+2023-01-01,2023,Bangladesh,Government action,Content blocking,0,0,
+2024-01-01,2024,Bangladesh,Government action,Network shutdown,0,0,
+2024-01-01,2024,Bangladesh,Government action,Content blocking,0,0,
+2025-01-01,2025,Bangladesh,Government action,Network shutdown,0,0,
+2025-01-01,2025,Bangladesh,Government action,Content blocking,0,0,
+2020-01-01,2020,Bangladesh,War/conflict,Network shutdown,0,0,
+2020-01-01,2020,Bangladesh,War/conflict,Content blocking,0,0,
+2021-01-01,2021,Bangladesh,War/conflict,Network shutdown,0,0,
+2021-01-01,2021,Bangladesh,War/conflict,Content blocking,0,0,
+2022-01-01,2022,Bangladesh,War/conflict,Network shutdown,0,0,
+2022-01-01,2022,Bangladesh,War/conflict,Content blocking,0,0,
+2023-01-01,2023,Bangladesh,War/conflict,Network shutdown,0,0,
+2023-01-01,2023,Bangladesh,War/conflict,Content blocking,0,0,
+2024-01-01,2024,Bangladesh,War/conflict,Network shutdown,0,0,
+2024-01-01,2024,Bangladesh,War/conflict,Content blocking,0,0,
+2025-01-01,2025,Bangladesh,War/conflict,Network shutdown,0,0,
+2025-01-01,2025,Bangladesh,War/conflict,Content blocking,0,0,
+2020-01-01,2020,Uganda,All causes,Network shutdown,0,0,
+2020-01-01,2020,Uganda,All causes,Content blocking,0,0,
+2021-01-01,2021,Uganda,All causes,Network shutdown,1,3,33.33
+2021-01-01,2021,Uganda,All causes,Content blocking,2,3,66.67
+2022-01-01,2022,Uganda,All causes,Network shutdown,0,0,
+2022-01-01,2022,Uganda,All causes,Content blocking,0,0,
+2023-01-01,2023,Uganda,All causes,Network shutdown,0,0,
+2023-01-01,2023,Uganda,All causes,Content blocking,0,0,
+2024-01-01,2024,Uganda,All causes,Network shutdown,0,0,
+2024-01-01,2024,Uganda,All causes,Content blocking,0,0,
+2025-01-01,2025,Uganda,All causes,Network shutdown,0,0,
+2025-01-01,2025,Uganda,All causes,Content blocking,0,0,
+2020-01-01,2020,Uganda,Exams,Network shutdown,0,0,
+2020-01-01,2020,Uganda,Exams,Content blocking,0,0,
+2021-01-01,2021,Uganda,Exams,Network shutdown,0,0,
+2021-01-01,2021,Uganda,Exams,Content blocking,0,0,
+2022-01-01,2022,Uganda,Exams,Network shutdown,0,0,
+2022-01-01,2022,Uganda,Exams,Content blocking,0,0,
+2023-01-01,2023,Uganda,Exams,Network shutdown,0,0,
+2023-01-01,2023,Uganda,Exams,Content blocking,0,0,
+2024-01-01,2024,Uganda,Exams,Network shutdown,0,0,
+2024-01-01,2024,Uganda,Exams,Content blocking,0,0,
+2025-01-01,2025,Uganda,Exams,Network shutdown,0,0,
+2025-01-01,2025,Uganda,Exams,Content blocking,0,0,
+2020-01-01,2020,Uganda,Elections,Network shutdown,0,0,
+2020-01-01,2020,Uganda,Elections,Content blocking,0,0,
+2021-01-01,2021,Uganda,Elections,Network shutdown,1,3,33.33
+2021-01-01,2021,Uganda,Elections,Content blocking,2,3,66.67
+2022-01-01,2022,Uganda,Elections,Network shutdown,0,0,
+2022-01-01,2022,Uganda,Elections,Content blocking,0,0,
+2023-01-01,2023,Uganda,Elections,Network shutdown,0,0,
+2023-01-01,2023,Uganda,Elections,Content blocking,0,0,
+2024-01-01,2024,Uganda,Elections,Network shutdown,0,0,
+2024-01-01,2024,Uganda,Elections,Content blocking,0,0,
+2025-01-01,2025,Uganda,Elections,Network shutdown,0,0,
+2025-01-01,2025,Uganda,Elections,Content blocking,0,0,
+2020-01-01,2020,Uganda,Protests,Network shutdown,0,0,
+2020-01-01,2020,Uganda,Protests,Content blocking,0,0,
+2021-01-01,2021,Uganda,Protests,Network shutdown,0,0,
+2021-01-01,2021,Uganda,Protests,Content blocking,0,0,
+2022-01-01,2022,Uganda,Protests,Network shutdown,0,0,
+2022-01-01,2022,Uganda,Protests,Content blocking,0,0,
+2023-01-01,2023,Uganda,Protests,Network shutdown,0,0,
+2023-01-01,2023,Uganda,Protests,Content blocking,0,0,
+2024-01-01,2024,Uganda,Protests,Network shutdown,0,0,
+2024-01-01,2024,Uganda,Protests,Content blocking,0,0,
+2025-01-01,2025,Uganda,Protests,Network shutdown,0,0,
+2025-01-01,2025,Uganda,Protests,Content blocking,0,0,
+2020-01-01,2020,Uganda,Government action,Network shutdown,0,0,
+2020-01-01,2020,Uganda,Government action,Content blocking,0,0,
+2021-01-01,2021,Uganda,Government action,Network shutdown,0,0,
+2021-01-01,2021,Uganda,Government action,Content blocking,0,0,
+2022-01-01,2022,Uganda,Government action,Network shutdown,0,0,
+2022-01-01,2022,Uganda,Government action,Content blocking,0,0,
+2023-01-01,2023,Uganda,Government action,Network shutdown,0,0,
+2023-01-01,2023,Uganda,Government action,Content blocking,0,0,
+2024-01-01,2024,Uganda,Government action,Network shutdown,0,0,
+2024-01-01,2024,Uganda,Government action,Content blocking,0,0,
+2025-01-01,2025,Uganda,Government action,Network shutdown,0,0,
+2025-01-01,2025,Uganda,Government action,Content blocking,0,0,
+2020-01-01,2020,Uganda,War/conflict,Network shutdown,0,0,
+2020-01-01,2020,Uganda,War/conflict,Content blocking,0,0,
+2021-01-01,2021,Uganda,War/conflict,Network shutdown,0,0,
+2021-01-01,2021,Uganda,War/conflict,Content blocking,0,0,
+2022-01-01,2022,Uganda,War/conflict,Network shutdown,0,0,
+2022-01-01,2022,Uganda,War/conflict,Content blocking,0,0,
+2023-01-01,2023,Uganda,War/conflict,Network shutdown,0,0,
+2023-01-01,2023,Uganda,War/conflict,Content blocking,0,0,
+2024-01-01,2024,Uganda,War/conflict,Network shutdown,0,0,
+2024-01-01,2024,Uganda,War/conflict,Content blocking,0,0,
+2025-01-01,2025,Uganda,War/conflict,Network shutdown,0,0,
+2025-01-01,2025,Uganda,War/conflict,Content blocking,0,0,
+2020-01-01,2020,Pakistan,All causes,Network shutdown,1,1,100.0
+2020-01-01,2020,Pakistan,All causes,Content blocking,0,1,0.0
+2021-01-01,2021,Pakistan,All causes,Network shutdown,0,1,0.0
+2021-01-01,2021,Pakistan,All causes,Content blocking,1,1,100.0
+2022-01-01,2022,Pakistan,All causes,Network shutdown,0,0,
+2022-01-01,2022,Pakistan,All causes,Content blocking,0,0,
+2023-01-01,2023,Pakistan,All causes,Network shutdown,2,3,66.67
+2023-01-01,2023,Pakistan,All causes,Content blocking,1,3,33.33
+2024-01-01,2024,Pakistan,All causes,Network shutdown,5,5,100.0
+2024-01-01,2024,Pakistan,All causes,Content blocking,0,5,0.0
+2025-01-01,2025,Pakistan,All causes,Network shutdown,0,0,
+2025-01-01,2025,Pakistan,All causes,Content blocking,0,0,
+2020-01-01,2020,Pakistan,Exams,Network shutdown,0,0,
+2020-01-01,2020,Pakistan,Exams,Content blocking,0,0,
+2021-01-01,2021,Pakistan,Exams,Network shutdown,0,0,
+2021-01-01,2021,Pakistan,Exams,Content blocking,0,0,
+2022-01-01,2022,Pakistan,Exams,Network shutdown,0,0,
+2022-01-01,2022,Pakistan,Exams,Content blocking,0,0,
+2023-01-01,2023,Pakistan,Exams,Network shutdown,0,0,
+2023-01-01,2023,Pakistan,Exams,Content blocking,0,0,
+2024-01-01,2024,Pakistan,Exams,Network shutdown,0,0,
+2024-01-01,2024,Pakistan,Exams,Content blocking,0,0,
+2025-01-01,2025,Pakistan,Exams,Network shutdown,0,0,
+2025-01-01,2025,Pakistan,Exams,Content blocking,0,0,
+2020-01-01,2020,Pakistan,Elections,Network shutdown,0,0,
+2020-01-01,2020,Pakistan,Elections,Content blocking,0,0,
+2021-01-01,2021,Pakistan,Elections,Network shutdown,0,0,
+2021-01-01,2021,Pakistan,Elections,Content blocking,0,0,
+2022-01-01,2022,Pakistan,Elections,Network shutdown,0,0,
+2022-01-01,2022,Pakistan,Elections,Content blocking,0,0,
+2023-01-01,2023,Pakistan,Elections,Network shutdown,0,0,
+2023-01-01,2023,Pakistan,Elections,Content blocking,0,0,
+2024-01-01,2024,Pakistan,Elections,Network shutdown,2,2,100.0
+2024-01-01,2024,Pakistan,Elections,Content blocking,0,2,0.0
+2025-01-01,2025,Pakistan,Elections,Network shutdown,0,0,
+2025-01-01,2025,Pakistan,Elections,Content blocking,0,0,
+2020-01-01,2020,Pakistan,Protests,Network shutdown,0,0,
+2020-01-01,2020,Pakistan,Protests,Content blocking,0,0,
+2021-01-01,2021,Pakistan,Protests,Network shutdown,0,1,0.0
+2021-01-01,2021,Pakistan,Protests,Content blocking,1,1,100.0
+2022-01-01,2022,Pakistan,Protests,Network shutdown,0,0,
+2022-01-01,2022,Pakistan,Protests,Content blocking,0,0,
+2023-01-01,2023,Pakistan,Protests,Network shutdown,1,1,100.0
+2023-01-01,2023,Pakistan,Protests,Content blocking,0,1,0.0
+2024-01-01,2024,Pakistan,Protests,Network shutdown,0,0,
+2024-01-01,2024,Pakistan,Protests,Content blocking,0,0,
+2025-01-01,2025,Pakistan,Protests,Network shutdown,0,0,
+2025-01-01,2025,Pakistan,Protests,Content blocking,0,0,
+2020-01-01,2020,Pakistan,Government action,Network shutdown,0,0,
+2020-01-01,2020,Pakistan,Government action,Content blocking,0,0,
+2021-01-01,2021,Pakistan,Government action,Network shutdown,0,0,
+2021-01-01,2021,Pakistan,Government action,Content blocking,0,0,
+2022-01-01,2022,Pakistan,Government action,Network shutdown,0,0,
+2022-01-01,2022,Pakistan,Government action,Content blocking,0,0,
+2023-01-01,2023,Pakistan,Government action,Network shutdown,1,2,50.0
+2023-01-01,2023,Pakistan,Government action,Content blocking,1,2,50.0
+2024-01-01,2024,Pakistan,Government action,Network shutdown,3,3,100.0
+2024-01-01,2024,Pakistan,Government action,Content blocking,0,3,0.0
+2025-01-01,2025,Pakistan,Government action,Network shutdown,0,0,
+2025-01-01,2025,Pakistan,Government action,Content blocking,0,0,
+2020-01-01,2020,Pakistan,War/conflict,Network shutdown,1,1,100.0
+2020-01-01,2020,Pakistan,War/conflict,Content blocking,0,1,0.0
+2021-01-01,2021,Pakistan,War/conflict,Network shutdown,0,0,
+2021-01-01,2021,Pakistan,War/conflict,Content blocking,0,0,
+2022-01-01,2022,Pakistan,War/conflict,Network shutdown,0,0,
+2022-01-01,2022,Pakistan,War/conflict,Content blocking,0,0,
+2023-01-01,2023,Pakistan,War/conflict,Network shutdown,0,0,
+2023-01-01,2023,Pakistan,War/conflict,Content blocking,0,0,
+2024-01-01,2024,Pakistan,War/conflict,Network shutdown,0,0,
+2024-01-01,2024,Pakistan,War/conflict,Content blocking,0,0,
+2025-01-01,2025,Pakistan,War/conflict,Network shutdown,0,0,
+2025-01-01,2025,Pakistan,War/conflict,Content blocking,0,0,
