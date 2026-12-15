@@ -1,0 +1,1063 @@
+Country,Region,Year,DemocracyScore,Incidents
+Afghanistan,Asia,2020,0.336,0
+Afghanistan,Asia,2021,0.144,0
+Afghanistan,Asia,2022,0.076,0
+Afghanistan,Asia,2023,0.073,0
+Afghanistan,Asia,2024,0.08,0
+Afghanistan,Asia,2025,0.069,0
+Angola,Africa,2020,0.336,0
+Angola,Africa,2021,0.325,0
+Angola,Africa,2022,0.326,0
+Angola,Africa,2023,0.329,0
+Angola,Africa,2024,0.342,0
+Angola,Africa,2025,0.344,0
+Albania,Europe,2020,0.528,0
+Albania,Europe,2021,0.526,0
+Albania,Europe,2022,0.517,0
+Albania,Europe,2023,0.505,0
+Albania,Europe,2024,0.51,0
+Albania,Europe,2025,0.484,0
+United Arab Emirates,Asia,2020,0.102,0
+United Arab Emirates,Asia,2021,0.1,0
+United Arab Emirates,Asia,2022,0.101,0
+United Arab Emirates,Asia,2023,0.102,0
+United Arab Emirates,Asia,2024,0.104,0
+United Arab Emirates,Asia,2025,0.104,0
+Argentina,Americas,2020,0.797,0
+Argentina,Americas,2021,0.796,0
+Argentina,Americas,2022,0.831,0
+Argentina,Americas,2023,0.838,0
+Argentina,Americas,2024,0.721,0
+Argentina,Americas,2025,0.69,0
+Armenia,Asia,2020,0.781,0
+Armenia,Asia,2021,0.724,0
+Armenia,Asia,2022,0.654,0
+Armenia,Asia,2023,0.631,0
+Armenia,Asia,2024,0.625,0
+Armenia,Asia,2025,0.614,0
+Australia,Oceania,2020,0.837,0
+Australia,Oceania,2021,0.828,0
+Australia,Oceania,2022,0.846,0
+Australia,Oceania,2023,0.851,0
+Australia,Oceania,2024,0.848,0
+Australia,Oceania,2025,0.844,0
+Austria,Europe,2020,0.858,0
+Austria,Europe,2021,0.854,0
+Austria,Europe,2022,0.841,0
+Austria,Europe,2023,0.848,0
+Austria,Europe,2024,0.84,0
+Austria,Europe,2025,0.839,0
+Azerbaijan,Asia,2020,0.194,1
+Azerbaijan,Asia,2021,0.193,0
+Azerbaijan,Asia,2022,0.185,0
+Azerbaijan,Asia,2023,0.185,0
+Azerbaijan,Asia,2024,0.174,0
+Azerbaijan,Asia,2025,0.171,0
+Burundi,Africa,2020,0.168,1
+Burundi,Africa,2021,0.181,0
+Burundi,Africa,2022,0.189,0
+Burundi,Africa,2023,0.186,0
+Burundi,Africa,2024,0.178,0
+Burundi,Africa,2025,0.185,0
+Belgium,Europe,2020,0.897,0
+Belgium,Europe,2021,0.897,0
+Belgium,Europe,2022,0.895,0
+Belgium,Europe,2023,0.895,0
+Belgium,Europe,2024,0.891,0
+Belgium,Europe,2025,0.889,0
+Benin,Africa,2020,0.408,0
+Benin,Africa,2021,0.39,0
+Benin,Africa,2022,0.423,0
+Benin,Africa,2023,0.487,0
+Benin,Africa,2024,0.491,0
+Benin,Africa,2025,0.493,0
+Burkina Faso,Africa,2020,0.662,0
+Burkina Faso,Africa,2021,0.634,1
+Burkina Faso,Africa,2022,0.275,1
+Burkina Faso,Africa,2023,0.212,0
+Burkina Faso,Africa,2024,0.154,0
+Burkina Faso,Africa,2025,0.134,0
+Bangladesh,Asia,2020,0.255,0
+Bangladesh,Asia,2021,0.255,2
+Bangladesh,Asia,2022,0.261,0
+Bangladesh,Asia,2023,0.253,1
+Bangladesh,Asia,2024,0.225,4
+Bangladesh,Asia,2025,0.195,0
+Bulgaria,Europe,2020,0.607,0
+Bulgaria,Europe,2021,0.665,0
+Bulgaria,Europe,2022,0.679,0
+Bulgaria,Europe,2023,0.659,0
+Bulgaria,Europe,2024,0.645,0
+Bulgaria,Europe,2025,0.599,0
+Bahrain,Asia,2020,0.132,0
+Bahrain,Asia,2021,0.134,0
+Bahrain,Asia,2022,0.135,0
+Bahrain,Asia,2023,0.138,0
+Bahrain,Asia,2024,0.138,0
+Bahrain,Asia,2025,0.139,0
+Bosnia and Herzegovina,Europe,2020,0.517,0
+Bosnia and Herzegovina,Europe,2021,0.508,0
+Bosnia and Herzegovina,Europe,2022,0.521,0
+Bosnia and Herzegovina,Europe,2023,0.502,0
+Bosnia and Herzegovina,Europe,2024,0.507,0
+Bosnia and Herzegovina,Europe,2025,0.498,0
+Belarus,Europe,2020,0.208,5
+Belarus,Europe,2021,0.172,0
+Belarus,Europe,2022,0.171,0
+Belarus,Europe,2023,0.157,0
+Belarus,Europe,2024,0.16,0
+Belarus,Europe,2025,0.163,0
+Bolivia,Americas,2020,0.275,0
+Bolivia,Americas,2021,0.608,0
+Bolivia,Americas,2022,0.587,0
+Bolivia,Americas,2023,0.586,0
+Bolivia,Americas,2024,0.577,0
+Bolivia,Americas,2025,0.605,0
+Brazil,Americas,2020,0.699,0
+Brazil,Americas,2021,0.69,0
+Brazil,Americas,2022,0.699,0
+Brazil,Americas,2023,0.79,0
+Brazil,Americas,2024,0.799,0
+Brazil,Americas,2025,0.784,0
+Barbados,Americas,2020,0.811,0
+Barbados,Americas,2021,0.807,0
+Barbados,Americas,2022,0.802,0
+Barbados,Americas,2023,0.802,0
+Barbados,Americas,2024,0.802,0
+Barbados,Americas,2025,0.797,0
+Bhutan,Asia,2020,0.598,0
+Bhutan,Asia,2021,0.574,0
+Bhutan,Asia,2022,0.558,0
+Bhutan,Asia,2023,0.532,0
+Bhutan,Asia,2024,0.565,0
+Bhutan,Asia,2025,0.566,0
+Botswana,Africa,2020,0.589,0
+Botswana,Africa,2021,0.587,0
+Botswana,Africa,2022,0.573,0
+Botswana,Africa,2023,0.564,0
+Botswana,Africa,2024,0.595,0
+Botswana,Africa,2025,0.665,0
+Central African Republic,Africa,2020,0.374,0
+Central African Republic,Africa,2021,0.343,0
+Central African Republic,Africa,2022,0.326,0
+Central African Republic,Africa,2023,0.301,0
+Central African Republic,Africa,2024,0.299,0
+Central African Republic,Africa,2025,0.293,0
+Canada,Americas,2020,0.849,0
+Canada,Americas,2021,0.843,0
+Canada,Americas,2022,0.848,0
+Canada,Americas,2023,0.847,0
+Canada,Americas,2024,0.841,0
+Canada,Americas,2025,0.84,0
+Switzerland,Europe,2020,0.902,0
+Switzerland,Europe,2021,0.896,0
+Switzerland,Europe,2022,0.893,0
+Switzerland,Europe,2023,0.884,0
+Switzerland,Europe,2024,0.882,0
+Switzerland,Europe,2025,0.882,0
+Chile,Americas,2020,0.837,0
+Chile,Americas,2021,0.841,0
+Chile,Americas,2022,0.833,0
+Chile,Americas,2023,0.836,0
+Chile,Americas,2024,0.845,0
+Chile,Americas,2025,0.839,0
+China,Asia,2020,0.075,0
+China,Asia,2021,0.077,0
+China,Asia,2022,0.075,0
+China,Asia,2023,0.074,0
+China,Asia,2024,0.073,0
+China,Asia,2025,0.072,0
+Ivory Coast,Africa,2020,0.499,0
+Ivory Coast,Africa,2021,0.435,0
+Ivory Coast,Africa,2022,0.443,0
+Ivory Coast,Africa,2023,0.445,0
+Ivory Coast,Africa,2024,0.429,0
+Ivory Coast,Africa,2025,0.394,0
+Cameroon,Africa,2020,0.285,0
+Cameroon,Africa,2021,0.282,0
+Cameroon,Africa,2022,0.291,0
+Cameroon,Africa,2023,0.279,0
+Cameroon,Africa,2024,0.277,0
+Cameroon,Africa,2025,0.26,0
+Democratic Republic of the Congo,Africa,2020,0.347,0
+Democratic Republic of the Congo,Africa,2021,0.342,0
+Democratic Republic of the Congo,Africa,2022,0.336,0
+Democratic Republic of the Congo,Africa,2023,0.333,0
+Democratic Republic of the Congo,Africa,2024,0.308,0
+Democratic Republic of the Congo,Africa,2025,0.306,2
+Republic of the Congo,Africa,2020,0.257,0
+Republic of the Congo,Africa,2021,0.254,1
+Republic of the Congo,Africa,2022,0.243,0
+Republic of the Congo,Africa,2023,0.253,0
+Republic of the Congo,Africa,2024,0.255,0
+Republic of the Congo,Africa,2025,0.243,0
+Colombia,Americas,2020,0.643,0
+Colombia,Americas,2021,0.654,0
+Colombia,Americas,2022,0.696,0
+Colombia,Americas,2023,0.711,0
+Colombia,Americas,2024,0.698,0
+Colombia,Americas,2025,0.679,0
+Comoros,Africa,2020,0.28,0
+Comoros,Africa,2021,0.28,0
+Comoros,Africa,2022,0.272,0
+Comoros,Africa,2023,0.264,0
+Comoros,Africa,2024,0.276,1
+Comoros,Africa,2025,0.293,0
+Cape Verde,Africa,2020,0.793,0
+Cape Verde,Africa,2021,0.775,0
+Cape Verde,Africa,2022,0.754,0
+Cape Verde,Africa,2023,0.75,0
+Cape Verde,Africa,2024,0.752,0
+Cape Verde,Africa,2025,0.745,0
+Costa Rica,Americas,2020,0.895,0
+Costa Rica,Americas,2021,0.894,0
+Costa Rica,Americas,2022,0.866,0
+Costa Rica,Americas,2023,0.862,0
+Costa Rica,Americas,2024,0.862,0
+Costa Rica,Americas,2025,0.862,0
+Cuba,Americas,2020,0.178,0
+Cuba,Americas,2021,0.178,1
+Cuba,Americas,2022,0.178,2
+Cuba,Americas,2023,0.175,0
+Cuba,Americas,2024,0.178,1
+Cuba,Americas,2025,0.176,0
+Cyprus,Asia,2020,0.807,0
+Cyprus,Asia,2021,0.795,0
+Cyprus,Asia,2022,0.779,0
+Cyprus,Asia,2023,0.777,0
+Cyprus,Asia,2024,0.777,0
+Cyprus,Asia,2025,0.773,0
+Czechia,Europe,2020,0.806,0
+Czechia,Europe,2021,0.789,0
+Czechia,Europe,2022,0.854,0
+Czechia,Europe,2023,0.863,0
+Czechia,Europe,2024,0.865,0
+Czechia,Europe,2025,0.849,0
+Germany,Europe,2020,0.87,0
+Germany,Europe,2021,0.863,0
+Germany,Europe,2022,0.855,0
+Germany,Europe,2023,0.855,0
+Germany,Europe,2024,0.825,0
+Germany,Europe,2025,0.828,0
+Djibouti,Africa,2020,0.25,0
+Djibouti,Africa,2021,0.251,0
+Djibouti,Africa,2022,0.25,0
+Djibouti,Africa,2023,0.25,0
+Djibouti,Africa,2024,0.25,0
+Djibouti,Africa,2025,0.25,0
+Denmark,Europe,2020,0.915,0
+Denmark,Europe,2021,0.915,0
+Denmark,Europe,2022,0.915,0
+Denmark,Europe,2023,0.917,0
+Denmark,Europe,2024,0.917,0
+Denmark,Europe,2025,0.913,0
+Dominican Republic,Americas,2020,0.656,0
+Dominican Republic,Americas,2021,0.694,0
+Dominican Republic,Americas,2022,0.692,0
+Dominican Republic,Americas,2023,0.692,0
+Dominican Republic,Americas,2024,0.71,0
+Dominican Republic,Americas,2025,0.735,0
+Algeria,Africa,2020,0.279,1
+Algeria,Africa,2021,0.282,0
+Algeria,Africa,2022,0.269,0
+Algeria,Africa,2023,0.265,5
+Algeria,Africa,2024,0.26,5
+Algeria,Africa,2025,0.265,0
+Ecuador,Americas,2020,0.626,0
+Ecuador,Americas,2021,0.625,0
+Ecuador,Americas,2022,0.661,0
+Ecuador,Americas,2023,0.641,0
+Ecuador,Americas,2024,0.641,0
+Ecuador,Americas,2025,0.607,0
+Egypt,Africa,2020,0.176,0
+Egypt,Africa,2021,0.18,0
+Egypt,Africa,2022,0.183,0
+Egypt,Africa,2023,0.187,0
+Egypt,Africa,2024,0.186,0
+Egypt,Africa,2025,0.187,0
+Eritrea,Africa,2020,0.069,0
+Eritrea,Africa,2021,0.071,0
+Eritrea,Africa,2022,0.071,0
+Eritrea,Africa,2023,0.068,0
+Eritrea,Africa,2024,0.069,0
+Eritrea,Africa,2025,0.069,0
+Spain,Europe,2020,0.874,0
+Spain,Europe,2021,0.85,0
+Spain,Europe,2022,0.867,0
+Spain,Europe,2023,0.846,0
+Spain,Europe,2024,0.826,0
+Spain,Europe,2025,0.822,0
+Estonia,Europe,2020,0.897,0
+Estonia,Europe,2021,0.9,0
+Estonia,Europe,2022,0.896,0
+Estonia,Europe,2023,0.893,0
+Estonia,Europe,2024,0.893,0
+Estonia,Europe,2025,0.887,0
+Ethiopia,Africa,2020,0.32,1
+Ethiopia,Africa,2021,0.29,0
+Ethiopia,Africa,2022,0.3,0
+Ethiopia,Africa,2023,0.279,2
+Ethiopia,Africa,2024,0.26,0
+Ethiopia,Africa,2025,0.257,0
+Finland,Europe,2020,0.88,0
+Finland,Europe,2021,0.871,0
+Finland,Europe,2022,0.869,0
+Finland,Europe,2023,0.853,0
+Finland,Europe,2024,0.827,0
+Finland,Europe,2025,0.852,0
+Fiji,Oceania,2020,0.411,0
+Fiji,Oceania,2021,0.4,0
+Fiji,Oceania,2022,0.398,0
+Fiji,Oceania,2023,0.509,0
+Fiji,Oceania,2024,0.514,0
+Fiji,Oceania,2025,0.507,0
+France,Europe,2020,0.866,0
+France,Europe,2021,0.868,0
+France,Europe,2022,0.875,0
+France,Europe,2023,0.871,0
+France,Europe,2024,0.864,0
+France,Europe,2025,0.865,0
+Gabon,Africa,2020,0.368,0
+Gabon,Africa,2021,0.368,0
+Gabon,Africa,2022,0.362,0
+Gabon,Africa,2023,0.325,1
+Gabon,Africa,2024,0.227,0
+Gabon,Africa,2025,0.302,0
+United Kingdom,Europe,2020,0.871,0
+United Kingdom,Europe,2021,0.857,0
+United Kingdom,Europe,2022,0.844,0
+United Kingdom,Europe,2023,0.852,0
+United Kingdom,Europe,2024,0.832,0
+United Kingdom,Europe,2025,0.772,0
+Georgia,Asia,2020,0.616,0
+Georgia,Asia,2021,0.604,0
+Georgia,Asia,2022,0.607,0
+Georgia,Asia,2023,0.591,0
+Georgia,Asia,2024,0.48,0
+Georgia,Asia,2025,0.401,0
+Ghana,Africa,2020,0.718,0
+Ghana,Africa,2021,0.659,0
+Ghana,Africa,2022,0.663,0
+Ghana,Africa,2023,0.657,0
+Ghana,Africa,2024,0.665,0
+Ghana,Africa,2025,0.711,0
+Guinea,Africa,2020,0.295,2
+Guinea,Africa,2021,0.258,0
+Guinea,Africa,2022,0.172,0
+Guinea,Africa,2023,0.169,2
+Guinea,Africa,2024,0.159,0
+Guinea,Africa,2025,0.187,0
+The Gambia,Africa,2020,0.496,0
+The Gambia,Africa,2021,0.507,0
+The Gambia,Africa,2022,0.621,0
+The Gambia,Africa,2023,0.635,0
+The Gambia,Africa,2024,0.63,0
+The Gambia,Africa,2025,0.641,0
+Guinea-Bissau,Africa,2020,0.533,0
+Guinea-Bissau,Africa,2021,0.535,0
+Guinea-Bissau,Africa,2022,0.377,0
+Guinea-Bissau,Africa,2023,0.428,0
+Guinea-Bissau,Africa,2024,0.279,0
+Guinea-Bissau,Africa,2025,0.252,0
+Equatorial Guinea,Africa,2020,0.175,0
+Equatorial Guinea,Africa,2021,0.172,0
+Equatorial Guinea,Africa,2022,0.173,0
+Equatorial Guinea,Africa,2023,0.183,0
+Equatorial Guinea,Africa,2024,0.176,0
+Equatorial Guinea,Africa,2025,0.172,0
+Greece,Europe,2020,0.788,0
+Greece,Europe,2021,0.76,0
+Greece,Europe,2022,0.762,0
+Greece,Europe,2023,0.735,0
+Greece,Europe,2024,0.744,0
+Greece,Europe,2025,0.741,0
+Guatemala,Americas,2020,0.589,0
+Guatemala,Americas,2021,0.555,0
+Guatemala,Americas,2022,0.509,0
+Guatemala,Americas,2023,0.506,0
+Guatemala,Americas,2024,0.609,0
+Guatemala,Americas,2025,0.637,0
+Guyana,Americas,2020,0.555,0
+Guyana,Americas,2021,0.498,0
+Guyana,Americas,2022,0.491,0
+Guyana,Americas,2023,0.484,0
+Guyana,Americas,2024,0.491,0
+Guyana,Americas,2025,0.515,0
+Hong Kong,Asia,2020,0.255,0
+Hong Kong,Asia,2021,0.205,0
+Hong Kong,Asia,2022,0.16,0
+Hong Kong,Asia,2023,0.149,0
+Hong Kong,Asia,2024,0.158,0
+Hong Kong,Asia,2025,0.151,0
+Honduras,Americas,2020,0.372,0
+Honduras,Americas,2021,0.394,0
+Honduras,Americas,2022,0.544,0
+Honduras,Americas,2023,0.539,0
+Honduras,Americas,2024,0.538,0
+Honduras,Americas,2025,0.511,0
+Croatia,Europe,2020,0.756,0
+Croatia,Europe,2021,0.747,0
+Croatia,Europe,2022,0.724,0
+Croatia,Europe,2023,0.725,0
+Croatia,Europe,2024,0.71,0
+Croatia,Europe,2025,0.686,0
+Haiti,Americas,2020,0.4,0
+Haiti,Americas,2021,0.33,0
+Haiti,Americas,2022,0.233,0
+Haiti,Americas,2023,0.231,0
+Haiti,Americas,2024,0.237,0
+Haiti,Americas,2025,0.238,0
+Hungary,Europe,2020,0.46,0
+Hungary,Europe,2021,0.45,0
+Hungary,Europe,2022,0.447,0
+Hungary,Europe,2023,0.434,0
+Hungary,Europe,2024,0.444,0
+Hungary,Europe,2025,0.421,0
+Indonesia,Asia,2020,0.566,0
+Indonesia,Asia,2021,0.545,0
+Indonesia,Asia,2022,0.561,0
+Indonesia,Asia,2023,0.538,0
+Indonesia,Asia,2024,0.496,0
+Indonesia,Asia,2025,0.462,0
+India,Asia,2020,0.39,97
+India,Asia,2021,0.398,11
+India,Asia,2022,0.384,69
+India,Asia,2023,0.374,23
+India,Asia,2024,0.381,25
+India,Asia,2025,0.377,11
+Ireland,Europe,2020,0.891,0
+Ireland,Europe,2021,0.898,0
+Ireland,Europe,2022,0.892,0
+Ireland,Europe,2023,0.894,0
+Ireland,Europe,2024,0.895,0
+Ireland,Europe,2025,0.887,0
+Iran,Asia,2020,0.165,1
+Iran,Asia,2021,0.158,0
+Iran,Asia,2022,0.148,6
+Iran,Asia,2023,0.153,3
+Iran,Asia,2024,0.166,0
+Iran,Asia,2025,0.159,1
+Iraq,Asia,2020,0.376,1
+Iraq,Asia,2021,0.374,0
+Iraq,Asia,2022,0.385,0
+Iraq,Asia,2023,0.371,56
+Iraq,Asia,2024,0.361,46
+Iraq,Asia,2025,0.369,45
+Iceland,Europe,2020,0.859,0
+Iceland,Europe,2021,0.836,0
+Iceland,Europe,2022,0.832,0
+Iceland,Europe,2023,0.841,0
+Iceland,Europe,2024,0.842,0
+Iceland,Europe,2025,0.807,0
+Israel,Asia,2020,0.723,0
+Israel,Asia,2021,0.722,0
+Israel,Asia,2022,0.714,0
+Israel,Asia,2023,0.704,0
+Israel,Asia,2024,0.702,0
+Israel,Asia,2025,0.694,0
+Italy,Europe,2020,0.857,0
+Italy,Europe,2021,0.857,0
+Italy,Europe,2022,0.842,0
+Italy,Europe,2023,0.806,0
+Italy,Europe,2024,0.784,0
+Italy,Europe,2025,0.745,0
+Jamaica,Americas,2020,0.808,0
+Jamaica,Americas,2021,0.801,0
+Jamaica,Americas,2022,0.798,0
+Jamaica,Americas,2023,0.798,0
+Jamaica,Americas,2024,0.798,0
+Jamaica,Americas,2025,0.805,0
+Jordan,Asia,2020,0.258,0
+Jordan,Asia,2021,0.257,0
+Jordan,Asia,2022,0.256,0
+Jordan,Asia,2023,0.252,0
+Jordan,Asia,2024,0.274,0
+Jordan,Asia,2025,0.282,0
+Japan,Asia,2020,0.831,0
+Japan,Asia,2021,0.824,0
+Japan,Asia,2022,0.823,0
+Japan,Asia,2023,0.826,0
+Japan,Asia,2024,0.822,0
+Japan,Asia,2025,0.819,0
+Kazakhstan,Asia,2020,0.241,0
+Kazakhstan,Asia,2021,0.253,1
+Kazakhstan,Asia,2022,0.265,1
+Kazakhstan,Asia,2023,0.269,0
+Kazakhstan,Asia,2024,0.267,0
+Kazakhstan,Asia,2025,0.259,0
+Kenya,Africa,2020,0.503,0
+Kenya,Africa,2021,0.507,0
+Kenya,Africa,2022,0.55,0
+Kenya,Africa,2023,0.57,0
+Kenya,Africa,2024,0.557,1
+Kenya,Africa,2025,0.563,0
+Kyrgyzstan,Asia,2020,0.385,0
+Kyrgyzstan,Asia,2021,0.41,0
+Kyrgyzstan,Asia,2022,0.38,0
+Kyrgyzstan,Asia,2023,0.348,0
+Kyrgyzstan,Asia,2024,0.321,0
+Kyrgyzstan,Asia,2025,0.313,0
+Cambodia,Asia,2020,0.191,0
+Cambodia,Asia,2021,0.19,0
+Cambodia,Asia,2022,0.199,0
+Cambodia,Asia,2023,0.189,0
+Cambodia,Asia,2024,0.184,0
+Cambodia,Asia,2025,0.183,0
+South Korea,Asia,2020,0.85,0
+South Korea,Asia,2021,0.852,0
+South Korea,Asia,2022,0.802,0
+South Korea,Asia,2023,0.722,0
+South Korea,Asia,2024,0.724,0
+South Korea,Asia,2025,0.819,0
+Kuwait,Asia,2020,0.317,0
+Kuwait,Asia,2021,0.301,0
+Kuwait,Asia,2022,0.298,0
+Kuwait,Asia,2023,0.314,0
+Kuwait,Asia,2024,0.198,0
+Kuwait,Asia,2025,0.138,0
+Laos,Asia,2020,0.126,0
+Laos,Asia,2021,0.135,0
+Laos,Asia,2022,0.134,0
+Laos,Asia,2023,0.132,0
+Laos,Asia,2024,0.135,0
+Laos,Asia,2025,0.135,0
+Lebanon,Asia,2020,0.436,0
+Lebanon,Asia,2021,0.433,0
+Lebanon,Asia,2022,0.405,0
+Lebanon,Asia,2023,0.361,0
+Lebanon,Asia,2024,0.347,0
+Lebanon,Asia,2025,0.419,0
+Liberia,Africa,2020,0.633,0
+Liberia,Africa,2021,0.616,0
+Liberia,Africa,2022,0.618,0
+Liberia,Africa,2023,0.624,0
+Liberia,Africa,2024,0.61,0
+Liberia,Africa,2025,0.597,0
+Libya,Africa,2020,0.266,0
+Libya,Africa,2021,0.216,0
+Libya,Africa,2022,0.206,0
+Libya,Africa,2023,0.196,0
+Libya,Africa,2024,0.195,0
+Libya,Africa,2025,0.193,0
+Sri Lanka,Asia,2020,0.579,0
+Sri Lanka,Asia,2021,0.572,0
+Sri Lanka,Asia,2022,0.602,1
+Sri Lanka,Asia,2023,0.585,0
+Sri Lanka,Asia,2024,0.677,0
+Sri Lanka,Asia,2025,0.783,0
+Lesotho,Africa,2020,0.627,0
+Lesotho,Africa,2021,0.616,0
+Lesotho,Africa,2022,0.648,0
+Lesotho,Africa,2023,0.667,0
+Lesotho,Africa,2024,0.652,0
+Lesotho,Africa,2025,0.661,0
+Lithuania,Europe,2020,0.802,0
+Lithuania,Europe,2021,0.793,0
+Lithuania,Europe,2022,0.793,0
+Lithuania,Europe,2023,0.785,0
+Lithuania,Europe,2024,0.798,0
+Lithuania,Europe,2025,0.786,0
+Luxembourg,Europe,2020,0.872,0
+Luxembourg,Europe,2021,0.872,0
+Luxembourg,Europe,2022,0.872,0
+Luxembourg,Europe,2023,0.871,0
+Luxembourg,Europe,2024,0.869,0
+Luxembourg,Europe,2025,0.869,0
+Latvia,Europe,2020,0.822,0
+Latvia,Europe,2021,0.831,0
+Latvia,Europe,2022,0.829,0
+Latvia,Europe,2023,0.846,0
+Latvia,Europe,2024,0.834,0
+Latvia,Europe,2025,0.834,0
+Morocco,Africa,2020,0.257,0
+Morocco,Africa,2021,0.261,0
+Morocco,Africa,2022,0.262,0
+Morocco,Africa,2023,0.262,0
+Morocco,Africa,2024,0.261,0
+Morocco,Africa,2025,0.259,0
+Moldova,Europe,2020,0.651,0
+Moldova,Europe,2021,0.752,0
+Moldova,Europe,2022,0.76,0
+Moldova,Europe,2023,0.712,0
+Moldova,Europe,2024,0.622,0
+Moldova,Europe,2025,0.553,0
+Madagascar,Africa,2020,0.486,0
+Madagascar,Africa,2021,0.479,0
+Madagascar,Africa,2022,0.477,0
+Madagascar,Africa,2023,0.461,0
+Madagascar,Africa,2024,0.403,0
+Madagascar,Africa,2025,0.361,0
+Maldives,Asia,2020,0.581,0
+Maldives,Asia,2021,0.582,0
+Maldives,Asia,2022,0.586,0
+Maldives,Asia,2023,0.596,0
+Maldives,Asia,2024,0.577,0
+Maldives,Asia,2025,0.556,0
+Mexico,Americas,2020,0.664,0
+Mexico,Americas,2021,0.624,0
+Mexico,Americas,2022,0.584,0
+Mexico,Americas,2023,0.548,0
+Mexico,Americas,2024,0.496,0
+Mexico,Americas,2025,0.469,0
+North Macedonia,Europe,2020,0.598,0
+North Macedonia,Europe,2021,0.592,0
+North Macedonia,Europe,2022,0.56,0
+North Macedonia,Europe,2023,0.562,0
+North Macedonia,Europe,2024,0.557,0
+North Macedonia,Europe,2025,0.562,0
+Mali,Africa,2020,0.421,1
+Mali,Africa,2021,0.243,0
+Mali,Africa,2022,0.231,0
+Mali,Africa,2023,0.229,0
+Mali,Africa,2024,0.192,0
+Mali,Africa,2025,0.164,0
+Malta,Europe,2020,0.767,0
+Malta,Europe,2021,0.77,0
+Malta,Europe,2022,0.78,0
+Malta,Europe,2023,0.783,0
+Malta,Europe,2024,0.783,0
+Malta,Europe,2025,0.783,0
+Myanmar,Asia,2020,0.426,1
+Myanmar,Asia,2021,0.102,5
+Myanmar,Asia,2022,0.087,0
+Myanmar,Asia,2023,0.077,0
+Myanmar,Asia,2024,0.08,0
+Myanmar,Asia,2025,0.08,0
+Montenegro,Europe,2020,0.5,0
+Montenegro,Europe,2021,0.534,0
+Montenegro,Europe,2022,0.532,0
+Montenegro,Europe,2023,0.61,0
+Montenegro,Europe,2024,0.64,0
+Montenegro,Europe,2025,0.636,0
+Mongolia,Asia,2020,0.629,0
+Mongolia,Asia,2021,0.609,0
+Mongolia,Asia,2022,0.573,0
+Mongolia,Asia,2023,0.534,0
+Mongolia,Asia,2024,0.498,0
+Mongolia,Asia,2025,0.535,0
+Mozambique,Africa,2020,0.364,0
+Mozambique,Africa,2021,0.367,0
+Mozambique,Africa,2022,0.366,0
+Mozambique,Africa,2023,0.351,0
+Mozambique,Africa,2024,0.31,6
+Mozambique,Africa,2025,0.279,0
+Mauritania,Africa,2020,0.389,0
+Mauritania,Africa,2021,0.391,0
+Mauritania,Africa,2022,0.396,0
+Mauritania,Africa,2023,0.368,2
+Mauritania,Africa,2024,0.337,3
+Mauritania,Africa,2025,0.328,0
+Mauritius,Africa,2020,0.549,0
+Mauritius,Africa,2021,0.532,0
+Mauritius,Africa,2022,0.501,0
+Mauritius,Africa,2023,0.47,0
+Mauritius,Africa,2024,0.495,1
+Mauritius,Africa,2025,0.738,0
+Malawi,Africa,2020,0.534,0
+Malawi,Africa,2021,0.603,0
+Malawi,Africa,2022,0.611,0
+Malawi,Africa,2023,0.571,0
+Malawi,Africa,2024,0.563,0
+Malawi,Africa,2025,0.557,0
+Malaysia,Asia,2020,0.425,0
+Malaysia,Asia,2021,0.432,0
+Malaysia,Asia,2022,0.459,0
+Malaysia,Asia,2023,0.508,0
+Malaysia,Asia,2024,0.513,0
+Malaysia,Asia,2025,0.504,0
+Namibia,Africa,2020,0.632,0
+Namibia,Africa,2021,0.622,0
+Namibia,Africa,2022,0.626,0
+Namibia,Africa,2023,0.622,0
+Namibia,Africa,2024,0.624,0
+Namibia,Africa,2025,0.633,0
+Niger,Africa,2020,0.544,0
+Niger,Africa,2021,0.523,1
+Niger,Africa,2022,0.504,0
+Niger,Africa,2023,0.388,0
+Niger,Africa,2024,0.237,0
+Niger,Africa,2025,0.227,0
+Nigeria,Africa,2020,0.512,0
+Nigeria,Africa,2021,0.488,1
+Nigeria,Africa,2022,0.49,0
+Nigeria,Africa,2023,0.484,0
+Nigeria,Africa,2024,0.499,0
+Nigeria,Africa,2025,0.505,0
+Nicaragua,Americas,2020,0.215,0
+Nicaragua,Americas,2021,0.195,0
+Nicaragua,Americas,2022,0.158,0
+Nicaragua,Americas,2023,0.158,0
+Nicaragua,Americas,2024,0.151,0
+Nicaragua,Americas,2025,0.151,0
+Netherlands,Europe,2020,0.864,0
+Netherlands,Europe,2021,0.864,0
+Netherlands,Europe,2022,0.852,0
+Netherlands,Europe,2023,0.847,0
+Netherlands,Europe,2024,0.823,0
+Netherlands,Europe,2025,0.832,0
+Norway,Europe,2020,0.888,0
+Norway,Europe,2021,0.892,0
+Norway,Europe,2022,0.892,0
+Norway,Europe,2023,0.89,0
+Norway,Europe,2024,0.889,0
+Norway,Europe,2025,0.89,0
+Nepal,Asia,2020,0.598,0
+Nepal,Asia,2021,0.609,0
+Nepal,Asia,2022,0.631,0
+Nepal,Asia,2023,0.685,0
+Nepal,Asia,2024,0.669,0
+Nepal,Asia,2025,0.656,1
+New Zealand,Oceania,2020,0.882,0
+New Zealand,Oceania,2021,0.874,0
+New Zealand,Oceania,2022,0.878,0
+New Zealand,Oceania,2023,0.88,0
+New Zealand,Oceania,2024,0.868,0
+New Zealand,Oceania,2025,0.849,0
+Oman,Asia,2020,0.174,0
+Oman,Asia,2021,0.174,0
+Oman,Asia,2022,0.172,0
+Oman,Asia,2023,0.172,0
+Oman,Asia,2024,0.175,0
+Oman,Asia,2025,0.175,0
+Pakistan,Asia,2020,0.377,1
+Pakistan,Asia,2021,0.394,1
+Pakistan,Asia,2022,0.379,0
+Pakistan,Asia,2023,0.334,3
+Pakistan,Asia,2024,0.313,5
+Pakistan,Asia,2025,0.302,0
+Panama,Americas,2020,0.721,0
+Panama,Americas,2021,0.735,0
+Panama,Americas,2022,0.725,0
+Panama,Americas,2023,0.722,0
+Panama,Americas,2024,0.728,0
+Panama,Americas,2025,0.728,1
+Peru,Americas,2020,0.818,0
+Peru,Americas,2021,0.771,0
+Peru,Americas,2022,0.733,0
+Peru,Americas,2023,0.7,0
+Peru,Americas,2024,0.642,0
+Peru,Americas,2025,0.667,0
+Philippines,Asia,2020,0.405,0
+Philippines,Asia,2021,0.411,0
+Philippines,Asia,2022,0.411,0
+Philippines,Asia,2023,0.416,0
+Philippines,Asia,2024,0.411,0
+Philippines,Asia,2025,0.392,0
+Papua New Guinea,Oceania,2020,0.455,0
+Papua New Guinea,Oceania,2021,0.455,0
+Papua New Guinea,Oceania,2022,0.467,0
+Papua New Guinea,Oceania,2023,0.466,0
+Papua New Guinea,Oceania,2024,0.462,0
+Papua New Guinea,Oceania,2025,0.467,0
+Poland,Europe,2020,0.616,0
+Poland,Europe,2021,0.587,0
+Poland,Europe,2022,0.578,0
+Poland,Europe,2023,0.598,0
+Poland,Europe,2024,0.73,0
+Poland,Europe,2025,0.768,0
+North Korea,Asia,2020,0.083,0
+North Korea,Asia,2021,0.083,0
+North Korea,Asia,2022,0.083,0
+North Korea,Asia,2023,0.083,0
+North Korea,Asia,2024,0.084,0
+North Korea,Asia,2025,0.083,0
+Portugal,Europe,2020,0.886,0
+Portugal,Europe,2021,0.884,0
+Portugal,Europe,2022,0.847,0
+Portugal,Europe,2023,0.854,0
+Portugal,Europe,2024,0.836,0
+Portugal,Europe,2025,0.822,0
+Paraguay,Americas,2020,0.578,0
+Paraguay,Americas,2021,0.578,0
+Paraguay,Americas,2022,0.578,0
+Paraguay,Americas,2023,0.576,0
+Paraguay,Americas,2024,0.581,0
+Paraguay,Americas,2025,0.581,0
+Palestine/West Bank,Asia,2020,0.242,0
+Palestine/West Bank,Asia,2021,0.235,0
+Palestine/West Bank,Asia,2022,0.229,0
+Palestine/West Bank,Asia,2023,0.229,0
+Palestine/West Bank,Asia,2024,0.212,0
+Palestine/West Bank,Asia,2025,0.214,0
+Palestine/Gaza,Asia,2020,0.129,0
+Palestine/Gaza,Asia,2021,0.128,0
+Palestine/Gaza,Asia,2022,0.124,0
+Palestine/Gaza,Asia,2023,0.122,1
+Palestine/Gaza,Asia,2024,0.095,0
+Palestine/Gaza,Asia,2025,0.128,0
+Qatar,Asia,2020,0.038,0
+Qatar,Asia,2021,0.089,0
+Qatar,Asia,2022,0.086,0
+Qatar,Asia,2023,0.087,0
+Qatar,Asia,2024,0.087,0
+Qatar,Asia,2025,0.034,0
+Romania,Europe,2020,0.805,0
+Romania,Europe,2021,0.766,0
+Romania,Europe,2022,0.691,0
+Romania,Europe,2023,0.677,0
+Romania,Europe,2024,0.628,0
+Romania,Europe,2025,0.605,0
+Russia,Europe,2020,0.255,0
+Russia,Europe,2021,0.245,0
+Russia,Europe,2022,0.206,1
+Russia,Europe,2023,0.19,0
+Russia,Europe,2024,0.171,0
+Russia,Europe,2025,0.17,0
+Rwanda,Africa,2020,0.227,0
+Rwanda,Africa,2021,0.226,0
+Rwanda,Africa,2022,0.219,0
+Rwanda,Africa,2023,0.212,0
+Rwanda,Africa,2024,0.201,0
+Rwanda,Africa,2025,0.193,0
+Saudi Arabia,Asia,2020,0.014,0
+Saudi Arabia,Asia,2021,0.015,0
+Saudi Arabia,Asia,2022,0.015,0
+Saudi Arabia,Asia,2023,0.014,0
+Saudi Arabia,Asia,2024,0.015,0
+Saudi Arabia,Asia,2025,0.016,0
+Sudan,Africa,2020,0.167,0
+Sudan,Africa,2021,0.163,15
+Sudan,Africa,2022,0.158,11
+Sudan,Africa,2023,0.139,1
+Sudan,Africa,2024,0.137,1
+Sudan,Africa,2025,0.13,4
+Senegal,Africa,2020,0.728,0
+Senegal,Africa,2021,0.714,0
+Senegal,Africa,2022,0.686,0
+Senegal,Africa,2023,0.625,2
+Senegal,Africa,2024,0.605,2
+Senegal,Africa,2025,0.633,0
+Singapore,Asia,2020,0.402,0
+Singapore,Asia,2021,0.395,0
+Singapore,Asia,2022,0.395,0
+Singapore,Asia,2023,0.405,0
+Singapore,Asia,2024,0.418,0
+Singapore,Asia,2025,0.434,0
+Solomon Islands,Oceania,2020,0.655,0
+Solomon Islands,Oceania,2021,0.658,0
+Solomon Islands,Oceania,2022,0.659,0
+Solomon Islands,Oceania,2023,0.666,0
+Solomon Islands,Oceania,2024,0.688,0
+Solomon Islands,Oceania,2025,0.696,0
+Sierra Leone,Africa,2020,0.561,0
+Sierra Leone,Africa,2021,0.562,0
+Sierra Leone,Africa,2022,0.57,1
+Sierra Leone,Africa,2023,0.512,0
+Sierra Leone,Africa,2024,0.471,0
+Sierra Leone,Africa,2025,0.471,0
+El Salvador,Americas,2020,0.518,0
+El Salvador,Americas,2021,0.403,0
+El Salvador,Americas,2022,0.378,0
+El Salvador,Americas,2023,0.377,0
+El Salvador,Americas,2024,0.335,0
+El Salvador,Americas,2025,0.321,0
+Somalia,Africa,2020,0.154,0
+Somalia,Africa,2021,0.161,0
+Somalia,Africa,2022,0.158,0
+Somalia,Africa,2023,0.167,0
+Somalia,Africa,2024,0.165,0
+Somalia,Africa,2025,0.165,0
+Serbia,Europe,2020,0.349,0
+Serbia,Europe,2021,0.336,0
+Serbia,Europe,2022,0.357,0
+Serbia,Europe,2023,0.36,0
+Serbia,Europe,2024,0.315,0
+Serbia,Europe,2025,0.3,0
+South Sudan,Africa,2020,0.169,0
+South Sudan,Africa,2021,0.137,0
+South Sudan,Africa,2022,0.13,0
+South Sudan,Africa,2023,0.167,0
+South Sudan,Africa,2024,0.154,0
+South Sudan,Africa,2025,0.133,1
+Sao Tome and Principe,Africa,2020,0.66,0
+Sao Tome and Principe,Africa,2021,0.657,0
+Sao Tome and Principe,Africa,2022,0.65,0
+Sao Tome and Principe,Africa,2023,0.644,0
+Sao Tome and Principe,Africa,2024,0.632,0
+Sao Tome and Principe,Africa,2025,0.632,0
+Suriname,Americas,2020,0.754,0
+Suriname,Americas,2021,0.761,0
+Suriname,Americas,2022,0.781,0
+Suriname,Americas,2023,0.764,0
+Suriname,Americas,2024,0.767,0
+Suriname,Americas,2025,0.781,0
+Slovakia,Europe,2020,0.84,0
+Slovakia,Europe,2021,0.839,0
+Slovakia,Europe,2022,0.837,0
+Slovakia,Europe,2023,0.812,0
+Slovakia,Europe,2024,0.746,0
+Slovakia,Europe,2025,0.733,0
+Slovenia,Europe,2020,0.752,0
+Slovenia,Europe,2021,0.715,0
+Slovenia,Europe,2022,0.808,0
+Slovenia,Europe,2023,0.76,0
+Slovenia,Europe,2024,0.725,0
+Slovenia,Europe,2025,0.692,0
+Sweden,Europe,2020,0.901,0
+Sweden,Europe,2021,0.9,0
+Sweden,Europe,2022,0.892,0
+Sweden,Europe,2023,0.883,0
+Sweden,Europe,2024,0.881,0
+Sweden,Europe,2025,0.889,0
+Eswatini,Africa,2020,0.132,0
+Eswatini,Africa,2021,0.12,0
+Eswatini,Africa,2022,0.117,0
+Eswatini,Africa,2023,0.121,0
+Eswatini,Africa,2024,0.129,0
+Eswatini,Africa,2025,0.128,0
+Seychelles,Africa,2020,0.666,0
+Seychelles,Africa,2021,0.711,0
+Seychelles,Africa,2022,0.735,0
+Seychelles,Africa,2023,0.728,0
+Seychelles,Africa,2024,0.737,0
+Seychelles,Africa,2025,0.76,0
+Syria,Asia,2020,0.138,17
+Syria,Asia,2021,0.136,9
+Syria,Asia,2022,0.137,8
+Syria,Asia,2023,0.145,11
+Syria,Asia,2024,0.143,25
+Syria,Asia,2025,0.128,11
+Chad,Africa,2020,0.268,0
+Chad,Africa,2021,0.177,1
+Chad,Africa,2022,0.145,0
+Chad,Africa,2023,0.148,1
+Chad,Africa,2024,0.202,1
+Chad,Africa,2025,0.242,0
+Togo,Africa,2020,0.424,1
+Togo,Africa,2021,0.396,0
+Togo,Africa,2022,0.399,0
+Togo,Africa,2023,0.389,0
+Togo,Africa,2024,0.35,0
+Togo,Africa,2025,0.351,0
+Thailand,Asia,2020,0.201,0
+Thailand,Asia,2021,0.208,0
+Thailand,Asia,2022,0.216,0
+Thailand,Asia,2023,0.295,0
+Thailand,Asia,2024,0.41,0
+Thailand,Asia,2025,0.424,0
+Tajikistan,Asia,2020,0.17,0
+Tajikistan,Asia,2021,0.171,0
+Tajikistan,Asia,2022,0.164,0
+Tajikistan,Asia,2023,0.164,0
+Tajikistan,Asia,2024,0.168,0
+Tajikistan,Asia,2025,0.158,0
+Turkmenistan,Asia,2020,0.15,0
+Turkmenistan,Asia,2021,0.15,0
+Turkmenistan,Asia,2022,0.148,1
+Turkmenistan,Asia,2023,0.148,0
+Turkmenistan,Asia,2024,0.149,0
+Turkmenistan,Asia,2025,0.148,0
+Timor-Leste,Asia,2020,0.679,0
+Timor-Leste,Asia,2021,0.693,0
+Timor-Leste,Asia,2022,0.709,0
+Timor-Leste,Asia,2023,0.714,0
+Timor-Leste,Asia,2024,0.734,0
+Timor-Leste,Asia,2025,0.736,0
+Trinidad and Tobago,Americas,2020,0.788,0
+Trinidad and Tobago,Americas,2021,0.791,0
+Trinidad and Tobago,Americas,2022,0.778,0
+Trinidad and Tobago,Americas,2023,0.778,0
+Trinidad and Tobago,Americas,2024,0.773,0
+Trinidad and Tobago,Americas,2025,0.786,0
+Tunisia,Africa,2020,0.712,0
+Tunisia,Africa,2021,0.535,0
+Tunisia,Africa,2022,0.283,0
+Tunisia,Africa,2023,0.432,0
+Tunisia,Africa,2024,0.422,0
+Tunisia,Africa,2025,0.395,0
+Türkiye,Asia,2020,0.292,0
+Türkiye,Asia,2021,0.287,0
+Türkiye,Asia,2022,0.285,0
+Türkiye,Asia,2023,0.285,0
+Türkiye,Asia,2024,0.289,0
+Türkiye,Asia,2025,0.293,0
+Taiwan,Asia,2020,0.82,0
+Taiwan,Asia,2021,0.82,0
+Taiwan,Asia,2022,0.827,0
+Taiwan,Asia,2023,0.823,0
+Taiwan,Asia,2024,0.804,0
+Taiwan,Asia,2025,0.801,0
+Tanzania,Africa,2020,0.383,1
+Tanzania,Africa,2021,0.366,0
+Tanzania,Africa,2022,0.397,0
+Tanzania,Africa,2023,0.409,0
+Tanzania,Africa,2024,0.413,0
+Tanzania,Africa,2025,0.365,0
+Uganda,Africa,2020,0.285,0
+Uganda,Africa,2021,0.274,3
+Uganda,Africa,2022,0.269,0
+Uganda,Africa,2023,0.259,0
+Uganda,Africa,2024,0.261,0
+Uganda,Africa,2025,0.253,0
+Ukraine,Europe,2020,0.552,0
+Ukraine,Europe,2021,0.537,0
+Ukraine,Europe,2022,0.392,0
+Ukraine,Europe,2023,0.39,4
+Ukraine,Europe,2024,0.387,0
+Ukraine,Europe,2025,0.386,0
+Uruguay,Americas,2020,0.867,0
+Uruguay,Americas,2021,0.852,0
+Uruguay,Americas,2022,0.818,0
+Uruguay,Americas,2023,0.833,0
+Uruguay,Americas,2024,0.846,0
+Uruguay,Americas,2025,0.862,0
+United States of America,Americas,2020,0.815,0
+United States of America,Americas,2021,0.821,0
+United States of America,Americas,2022,0.833,0
+United States of America,Americas,2023,0.857,0
+United States of America,Americas,2024,0.843,0
+United States of America,Americas,2025,0.735,0
+Uzbekistan,Asia,2020,0.206,0
+Uzbekistan,Asia,2021,0.204,0
+Uzbekistan,Asia,2022,0.213,0
+Uzbekistan,Asia,2023,0.215,0
+Uzbekistan,Asia,2024,0.214,0
+Uzbekistan,Asia,2025,0.218,0
+Venezuela,Americas,2020,0.206,0
+Venezuela,Americas,2021,0.215,0
+Venezuela,Americas,2022,0.209,0
+Venezuela,Americas,2023,0.206,0
+Venezuela,Americas,2024,0.196,3
+Venezuela,Americas,2025,0.181,2
+Vietnam,Asia,2020,0.211,0
+Vietnam,Asia,2021,0.169,0
+Vietnam,Asia,2022,0.152,0
+Vietnam,Asia,2023,0.148,0
+Vietnam,Asia,2024,0.159,0
+Vietnam,Asia,2025,0.146,0
+Vanuatu,Oceania,2020,0.78,0
+Vanuatu,Oceania,2021,0.8,0
+Vanuatu,Oceania,2022,0.804,0
+Vanuatu,Oceania,2023,0.82,0
+Vanuatu,Oceania,2024,0.8,0
+Vanuatu,Oceania,2025,0.729,0
+Kosovo,Europe,2020,0.67,0
+Kosovo,Europe,2021,0.674,0
+Kosovo,Europe,2022,0.676,0
+Kosovo,Europe,2023,0.676,0
+Kosovo,Europe,2024,0.648,0
+Kosovo,Europe,2025,0.631,0
+Yemen,Asia,2020,0.113,0
+Yemen,Asia,2021,0.116,0
+Yemen,Asia,2022,0.123,1
+Yemen,Asia,2023,0.128,0
+Yemen,Asia,2024,0.126,0
+Yemen,Asia,2025,0.127,0
+South Africa,Africa,2020,0.719,0
+South Africa,Africa,2021,0.725,0
+South Africa,Africa,2022,0.718,0
+South Africa,Africa,2023,0.712,0
+South Africa,Africa,2024,0.734,0
+South Africa,Africa,2025,0.743,0
+Zambia,Africa,2020,0.353,0
+Zambia,Africa,2021,0.421,1
+Zambia,Africa,2022,0.52,0
+Zambia,Africa,2023,0.525,0
+Zambia,Africa,2024,0.512,0
+Zambia,Africa,2025,0.497,0
+Zimbabwe,Africa,2020,0.299,0
+Zimbabwe,Africa,2021,0.297,0
+Zimbabwe,Africa,2022,0.292,0
+Zimbabwe,Africa,2023,0.296,0
+Zimbabwe,Africa,2024,0.272,0
+Zimbabwe,Africa,2025,0.268,0
